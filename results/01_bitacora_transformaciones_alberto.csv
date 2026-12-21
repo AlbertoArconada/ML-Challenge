@@ -1,0 +1,14 @@
+Transformación / Regla aplicada,Impacto en train_split (6.954 filas)
+"Descomposición de Cabin en Deck, CabinNum, Side y CabinRegion (pd.cut)",6793 filas descompuestas
+Extracción de GroupSize e IsAlone desde PassengerId,6954 filas (5227 grupos)
+Imputación de HomePlanet nulo usando el planeta del mismo Group,69 registros modificados
+Imputación de HomePlanet nulo por cubierta (Deck A/B/C/T -> Europa),9 registros modificados
+Imputación de HomePlanet nulo por cubierta (Deck G -> Earth),36 registros modificados
+Imputación de gastos nulos a 0.0 si CryoSleep == True o Age <= 12,326 filas (339 celdas)
+Imputación de CryoSleep nulo a False si la suma de gastos > 0,86 registros modificados
+"Creación de TotalSpend, LuxurySpend, BasicSpend, LuxuryRatio, HasSpend, IsChild + log1p",6954 filas transformadas
+Imputación por mediana en Pipeline (Age / CabinNum),139 / 161 nulos residuales
+"Imputación por mediana en Pipeline (RoomService, FoodCourt, ShoppingMall, Spa, VRDeck)","81, 88, 85, 89, 80 nulos residuales"
+"Imputación por moda en Pipeline (HomePlanet, CryoSleep, Destination, VIP)","55, 82, 153, 158 nulos residuales"
+"Imputación por moda en Pipeline (Deck, Side, CabinRegion)","161, 161, 161 nulos residuales"
+"Descarte de columnas originales de texto libre/alta cardinalidad (PassengerId, Cabin, Name, Group)",4 columnas eliminadas -> 45 features finales
