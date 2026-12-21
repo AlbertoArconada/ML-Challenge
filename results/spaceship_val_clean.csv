@@ -1,0 +1,1740 @@
+PassengerId,HomePlanet,CryoSleep,Destination,Age,VIP,RoomService,FoodCourt,ShoppingMall,Spa,VRDeck,Transported,Group,GroupNumber,Deck,Side
+3857_01,Europa,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,3857,01,E,P
+7650_05,Earth,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,False,7650,05,G,S
+9139_01,Mars,False,TRAPPIST-1e,25.0,False,410.0,32.0,14.0,1239.0,10.0,False,9139,01,F,S
+6894_03,Mars,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,6894,03,F,S
+8471_01,Europa,False,55 Cancri e,66.0,True,0.0,1828.0,1.0,1873.0,45.0,False,8471,01,E,S
+1783_02,Earth,True,PSO J318.5-22,21.0,False,0.0,0.0,0.0,0.0,0.0,False,1783,02,G,S
+0539_01,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,0539,01,C,P
+4127_01,Europa,False,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,4127,01,B,P
+8932_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,912.0,41.0,False,8932,01,F,S
+8200_01,Earth,True,PSO J318.5-22,22.0,False,0.0,0.0,0.0,0.0,0.0,True,8200,01,G,P
+2062_01,Mars,False,TRAPPIST-1e,17.0,False,583.0,0.0,753.0,0.0,0.0,False,2062,01,F,S
+9257_01,Earth,False,TRAPPIST-1e,13.0,False,39.0,0.0,1085.0,24.0,0.0,False,9257,01,F,P
+2853_01,Earth,False,TRAPPIST-1e,20.0,False,56.0,757.0,111.0,0.0,0.0,True,2853,01,F,S
+6256_01,Earth,True,TRAPPIST-1e,53.0,False,0.0,0.0,0.0,0.0,0.0,True,6256,01,G,P
+3968_01,Earth,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,False,3968,01,G,P
+5157_01,Earth,False,TRAPPIST-1e,40.0,False,814.0,12.0,2.0,0.0,79.0,True,5157,01,G,S
+0085_01,Europa,True,TRAPPIST-1e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,0085,01,C,S
+2009_01,Europa,False,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,False,2009,01,B,P
+5963_01,Mars,False,55 Cancri e,23.0,False,112.0,1184.0,143.0,2.0,585.0,False,5963,01,F,P
+8419_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,168.0,481.0,0.0,0.0,True,8419,01,F,S
+5954_01,Mars,False,TRAPPIST-1e,25.0,False,2093.0,0.0,6.0,0.0,0.0,False,5954,01,E,S
+1980_02,Earth,False,TRAPPIST-1e,29.0,False,1434.0,5.0,0.0,0.0,0.0,False,1980,02,G,S
+1399_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,0.0,529.0,560.0,60.0,False,1399,01,F,S
+2300_01,Europa,False,55 Cancri e,19.0,False,0.0,0.0,0.0,0.0,8195.0,False,2300,01,C,P
+3044_01,Earth,False,TRAPPIST-1e,69.0,False,577.0,139.0,0.0,0.0,0.0,False,3044,01,F,P
+7521_01,Earth,False,TRAPPIST-1e,44.0,False,657.0,0.0,103.0,0.0,394.0,False,7521,01,F,P
+8005_02,Earth,True,PSO J318.5-22,17.0,False,0.0,0.0,0.0,0.0,0.0,True,8005,02,G,S
+3032_02,Earth,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,False,3032,02,G,S
+9267_01,Europa,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,9267,01,E,S
+0638_01,Europa,True,55 Cancri e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,0638,01,B,P
+4658_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,823.0,0.0,1821.0,1508.0,False,4658,01,D,S
+0072_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,1.0,0.0,0.0,1063.0,False,0072,01,F,S
+5389_01,Mars,False,TRAPPIST-1e,27.0,False,2.0,0.0,1320.0,0.0,26.0,True,5389,01,F,P
+5006_01,Europa,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,5006,01,B,P
+8786_01,Europa,True,55 Cancri e,59.0,False,0.0,0.0,0.0,0.0,0.0,True,8786,01,B,P
+6264_01,Earth,False,TRAPPIST-1e,18.0,False,108.0,2.0,11.0,0.0,680.0,False,6264,01,F,P
+3700_01,Earth,False,TRAPPIST-1e,23.0,False,58.0,396.0,15.0,0.0,180.0,False,3700,01,F,P
+3851_01,Europa,False,TRAPPIST-1e,57.0,False,205.0,4415.0,0.0,1589.0,305.0,False,3851,01,C,P
+9078_01,Earth,False,PSO J318.5-22,44.0,False,0.0,2.0,0.0,0.0,1556.0,False,9078,01,E,S
+4207_01,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,4207,01,B,S
+5847_01,Earth,False,TRAPPIST-1e,33.0,False,36.0,0.0,0.0,1415.0,0.0,False,5847,01,F,S
+6482_01,Mars,False,55 Cancri e,26.0,False,414.0,239.0,681.0,352.0,0.0,False,6482,01,F,S
+4080_01,Earth,False,55 Cancri e,20.0,False,719.0,0.0,10.0,0.0,0.0,False,4080,01,F,P
+6787_05,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,6787,05,F,P
+8783_01,Mars,False,TRAPPIST-1e,18.0,False,697.0,0.0,25.0,0.0,61.0,False,8783,01,D,P
+2663_01,Earth,False,55 Cancri e,13.0,False,0.0,0.0,0.0,4.0,811.0,True,2663,01,F,P
+2384_04,Earth,False,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,2384,04,G,S
+2618_01,Earth,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,2618,01,E,P
+8231_02,Earth,False,TRAPPIST-1e,65.0,False,0.0,0.0,113.0,208.0,587.0,False,8231,02,G,S
+6239_01,Earth,False,TRAPPIST-1e,19.0,False,2044.0,0.0,13.0,1.0,0.0,False,6239,01,F,S
+6302_01,Earth,False,TRAPPIST-1e,40.0,False,0.0,175.0,0.0,11.0,537.0,False,6302,01,F,P
+7609_01,Europa,False,55 Cancri e,40.0,True,0.0,21.0,0.0,1503.0,1392.0,False,7609,01,A,P
+8717_01,Earth,False,TRAPPIST-1e,38.0,False,139.0,9.0,0.0,0.0,582.0,False,8717,01,F,S
+6748_04,Mars,False,TRAPPIST-1e,34.0,False,470.0,0.0,0.0,45.0,539.0,False,6748,04,D,S
+0798_01,Mars,True,PSO J318.5-22,38.0,False,0.0,0.0,0.0,0.0,0.0,True,0798,01,F,S
+5819_01,Europa,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,5819,01,B,S
+4628_01,Europa,False,TRAPPIST-1e,45.0,False,0.0,7484.0,465.0,14.0,610.0,True,4628,01,C,S
+7358_01,Earth,False,55 Cancri e,23.0,False,3.0,0.0,2.0,61.0,634.0,False,7358,01,F,P
+3359_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,810.0,0.0,0.0,2.0,False,3359,01,G,S
+3873_01,Earth,False,TRAPPIST-1e,29.0,False,2478.0,0.0,31.0,4.0,11.0,False,3873,01,F,P
+4178_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,4.0,6.0,773.0,False,4178,01,G,P
+5714_05,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,5714,05,G,P
+1991_02,Earth,False,TRAPPIST-1e,22.0,False,213.0,85.0,352.0,12.0,1.0,True,1991,02,E,S
+7901_01,Mars,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,7901,01,F,S
+5111_03,Europa,False,TRAPPIST-1e,32.0,False,0.0,419.0,0.0,1984.0,521.0,False,5111,03,B,P
+3182_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,699.0,0.0,0.0,True,3182,01,F,S
+8612_01,Earth,False,TRAPPIST-1e,31.0,False,4.0,9.0,870.0,0.0,0.0,False,8612,01,G,P
+6659_01,Mars,False,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,6659,01,F,P
+1150_01,Earth,True,55 Cancri e,16.0,False,0.0,0.0,0.0,0.0,0.0,False,1150,01,G,S
+3506_01,Europa,True,55 Cancri e,48.0,False,0.0,0.0,0.0,0.0,0.0,True,3506,01,B,P
+2284_01,Mars,False,TRAPPIST-1e,18.0,False,262.0,302.0,1127.0,4225.0,0.0,False,2284,01,F,P
+6034_01,Mars,False,PSO J318.5-22,26.0,False,2042.0,0.0,2387.0,10.0,0.0,True,6034,01,E,P
+2264_01,Earth,False,TRAPPIST-1e,39.0,False,0.0,0.0,13.0,0.0,868.0,True,2264,01,F,S
+0671_01,Earth,True,PSO J318.5-22,46.0,False,0.0,0.0,0.0,0.0,0.0,True,0671,01,G,P
+1027_02,Mars,False,TRAPPIST-1e,46.0,False,1454.0,0.0,81.0,38.0,0.0,False,1027,02,F,P
+9074_03,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,False,9074,03,G,S
+6341_01,Mars,False,55 Cancri e,39.0,False,1884.0,0.0,1435.0,5.0,469.0,False,6341,01,D,S
+3476_02,Earth,False,55 Cancri e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,3476,02,G,P
+6487_01,Earth,False,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,22.0,1030.0,False,6487,01,F,P
+1550_02,Europa,False,55 Cancri e,53.0,True,5022.0,2376.0,0.0,0.0,235.0,False,1550,02,F,S
+1798_01,Earth,False,TRAPPIST-1e,39.0,False,1.0,275.0,33.0,376.0,105.0,False,1798,01,E,S
+4465_02,Europa,False,TRAPPIST-1e,43.0,False,31.0,76.0,0.0,1353.0,1713.0,False,4465,02,A,S
+5275_01,Earth,False,TRAPPIST-1e,29.0,False,0.0,10.0,0.0,594.0,120.0,False,5275,01,F,S
+5900_02,Mars,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,5900,02,F,P
+9168_02,Europa,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,9168,02,C,S
+1829_01,Europa,False,55 Cancri e,48.0,False,0.0,3578.0,80.0,123.0,0.0,True,1829,01,D,P
+2949_01,Earth,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,False,2949,01,G,P
+4780_01,Mars,False,TRAPPIST-1e,20.0,False,845.0,0.0,46.0,123.0,0.0,False,4780,01,E,S
+4750_01,Europa,False,TRAPPIST-1e,28.0,False,0.0,395.0,118.0,14.0,1647.0,False,4750,01,A,S
+0756_03,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,0756,03,B,S
+5915_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,0.0,39.0,0.0,749.0,False,5915,01,E,S
+1827_01,Earth,False,55 Cancri e,24.0,False,0.0,94.0,1.0,56.0,427.0,False,1827,01,F,S
+7974_02,Europa,False,TRAPPIST-1e,27.0,False,0.0,36.0,89.0,948.0,927.0,False,7974,02,C,P
+7614_01,Europa,True,55 Cancri e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,7614,01,C,P
+7870_01,Europa,True,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,7870,01,B,P
+7890_02,Earth,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,7890,02,G,S
+1186_05,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,False,1186,05,G,S
+1802_01,Earth,False,TRAPPIST-1e,33.0,False,0.0,0.0,2.0,787.0,1.0,False,1802,01,E,P
+0994_02,Earth,False,TRAPPIST-1e,26.0,False,621.0,1.0,98.0,11.0,135.0,False,0994,02,F,S
+6646_01,Earth,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,6646,01,G,S
+0034_01,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,0034,01,D,S
+4841_03,Europa,False,TRAPPIST-1e,25.0,False,21.0,2148.0,0.0,1966.0,12708.0,False,4841,03,B,S
+2491_01,Earth,False,PSO J318.5-22,25.0,False,2.0,2762.0,552.0,0.0,1391.0,False,2491,01,G,S
+2862_01,Mars,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,2862,01,E,S
+3897_01,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,False,3897,01,G,P
+0082_01,Mars,False,TRAPPIST-1e,42.0,False,7406.0,0.0,0.0,0.0,0.0,False,0082,01,F,P
+5447_02,Mars,False,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,5447,02,F,P
+8998_01,Earth,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,False,8998,01,G,S
+1778_01,Earth,True,PSO J318.5-22,15.0,False,0.0,0.0,0.0,0.0,0.0,False,1778,01,G,S
+2349_01,Earth,False,TRAPPIST-1e,35.0,False,0.0,722.0,0.0,0.0,185.0,False,2349,01,G,S
+8675_01,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8675,01,B,P
+7710_01,Europa,False,TRAPPIST-1e,27.0,False,118.0,1769.0,4127.0,118.0,619.0,True,7710,01,B,P
+5898_01,Earth,True,55 Cancri e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,5898,01,G,S
+8378_01,Earth,False,TRAPPIST-1e,13.0,False,0.0,0.0,505.0,2810.0,9.0,False,8378,01,F,S
+8420_01,Earth,False,TRAPPIST-1e,20.0,False,4210.0,4.0,0.0,58.0,0.0,False,8420,01,E,S
+1216_01,Earth,False,TRAPPIST-1e,20.0,False,65.0,905.0,0.0,0.0,0.0,True,1216,01,G,P
+7106_01,Mars,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,7106,01,F,S
+7398_01,Earth,False,TRAPPIST-1e,19.0,False,105.0,271.0,1.0,377.0,17.0,True,7398,01,F,P
+0930_01,Earth,False,TRAPPIST-1e,38.0,False,646.0,0.0,0.0,135.0,260.0,False,0930,01,F,P
+5811_01,Europa,False,55 Cancri e,36.0,False,1.0,4058.0,95.0,0.0,2109.0,False,5811,01,A,P
+5955_02,Mars,False,TRAPPIST-1e,27.0,False,1379.0,0.0,414.0,0.0,805.0,False,5955,02,F,S
+1988_01,Earth,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,False,1988,01,G,P
+3152_01,Earth,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,False,3152,01,G,S
+0170_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,221.0,567.0,False,0170,01,E,S
+6422_02,Mars,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,6422,02,F,P
+2137_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,2137,01,F,P
+3412_01,Europa,False,TRAPPIST-1e,48.0,False,0.0,12.0,0.0,7967.0,15.0,False,3412,01,B,P
+4632_02,Europa,True,TRAPPIST-1e,68.0,False,0.0,0.0,0.0,0.0,0.0,True,4632,02,C,S
+4256_01,Earth,False,TRAPPIST-1e,27.0,False,6.0,0.0,0.0,768.0,1141.0,False,4256,01,F,P
+4655_01,Europa,True,55 Cancri e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,4655,01,B,P
+6398_01,Earth,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,6398,01,G,P
+6672_03,Mars,False,PSO J318.5-22,30.0,False,77.0,71.0,1147.0,0.0,0.0,False,6672,03,E,P
+6402_02,Earth,True,TRAPPIST-1e,8.0,False,0.0,0.0,0.0,0.0,0.0,False,6402,02,G,P
+6638_01,Earth,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,False,6638,01,G,P
+7267_02,Europa,False,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,7267,02,C,S
+3779_01,Earth,False,TRAPPIST-1e,24.0,False,1.0,677.0,13.0,10.0,0.0,True,3779,01,F,S
+6896_02,Mars,False,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,6896,02,F,S
+2995_02,Europa,True,55 Cancri e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,2995,02,B,P
+6168_02,Earth,False,55 Cancri e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,6168,02,G,S
+4505_01,Europa,False,55 Cancri e,53.0,False,0.0,864.0,49.0,39.0,2376.0,True,4505,01,C,S
+8354_01,Europa,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,8354,01,B,S
+9174_01,Earth,False,PSO J318.5-22,54.0,False,65.0,670.0,0.0,177.0,0.0,True,9174,01,G,S
+4143_01,Mars,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,False,4143,01,E,P
+7403_01,Earth,False,TRAPPIST-1e,19.0,False,294.0,79.0,536.0,0.0,0.0,False,7403,01,G,P
+1079_01,Earth,False,55 Cancri e,41.0,False,638.0,0.0,133.0,0.0,0.0,False,1079,01,G,P
+0573_01,Earth,False,TRAPPIST-1e,27.0,False,14.0,809.0,25.0,54.0,0.0,False,0573,01,F,P
+3462_01,Europa,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,3462,01,C,P
+6744_02,Mars,False,TRAPPIST-1e,38.0,False,1717.0,16.0,39.0,0.0,48.0,False,6744,02,F,P
+2308_03,Europa,False,TRAPPIST-1e,33.0,False,0.0,2012.0,1.0,9124.0,4.0,False,2308,03,D,S
+5736_01,Earth,False,TRAPPIST-1e,23.0,False,1.0,0.0,1.0,0.0,618.0,False,5736,01,F,P
+5242_01,Earth,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,5242,01,G,S
+1091_01,Mars,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,1091,01,F,P
+7010_01,Earth,False,TRAPPIST-1e,16.0,False,418.0,195.0,100.0,88.0,90.0,False,7010,01,G,S
+2919_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,2919,02,F,S
+8157_05,Earth,False,55 Cancri e,1.0,False,0.0,0.0,0.0,0.0,0.0,True,8157,05,G,S
+5216_01,Earth,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,False,5216,01,G,P
+3572_01,Earth,False,TRAPPIST-1e,25.0,False,19.0,0.0,0.0,1679.0,0.0,False,3572,01,G,P
+4560_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,57.0,851.0,0.0,0.0,True,4560,01,G,S
+0133_02,Mars,False,TRAPPIST-1e,36.0,False,2738.0,0.0,0.0,0.0,0.0,False,0133,02,D,S
+3218_01,Earth,False,TRAPPIST-1e,36.0,False,5.0,623.0,88.0,5.0,1.0,True,3218,01,F,S
+6744_04,Mars,True,TRAPPIST-1e,58.0,False,0.0,0.0,0.0,0.0,0.0,False,6744,04,E,P
+4427_02,Europa,False,TRAPPIST-1e,31.0,False,0.0,46.0,0.0,209.0,2908.0,False,4427,02,D,S
+5162_02,Mars,False,55 Cancri e,39.0,False,98.0,0.0,125.0,0.0,1082.0,False,5162,02,F,S
+5852_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,727.0,260.0,False,5852,01,E,P
+9001_01,Earth,False,55 Cancri e,15.0,False,0.0,20.0,816.0,39.0,1.0,False,9001,01,F,S
+1673_01,Earth,False,55 Cancri e,16.0,False,876.0,0.0,5.0,1.0,16.0,False,1673,01,F,P
+5436_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,2.0,827.0,False,5436,01,F,S
+5256_01,Mars,False,TRAPPIST-1e,26.0,False,41.0,0.0,444.0,572.0,0.0,False,5256,01,D,S
+4635_01,Earth,True,PSO J318.5-22,16.0,False,0.0,0.0,0.0,0.0,0.0,True,4635,01,G,P
+8199_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,8199,01,G,P
+0070_01,Earth,False,TRAPPIST-1e,19.0,False,190.0,0.0,5.0,1.0,726.0,False,0070,01,F,P
+8409_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,8409,01,G,P
+0992_04,Europa,False,55 Cancri e,35.0,True,8030.0,300.0,0.0,0.0,1436.0,False,0992,04,F,S
+2966_01,Earth,False,TRAPPIST-1e,21.0,False,2.0,417.0,323.0,0.0,84.0,True,2966,01,E,P
+8055_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,846.0,59.0,0.0,False,8055,01,E,S
+6971_02,Europa,False,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,6971,02,C,P
+7143_01,Mars,False,TRAPPIST-1e,31.0,False,907.0,0.0,437.0,2.0,0.0,False,7143,01,F,S
+2445_01,Earth,False,TRAPPIST-1e,43.0,False,602.0,3.0,27.0,89.0,69.0,False,2445,01,E,S
+1460_02,Earth,True,PSO J318.5-22,13.0,False,0.0,0.0,0.0,0.0,0.0,True,1460,02,G,P
+8897_01,Earth,True,PSO J318.5-22,24.0,False,0.0,0.0,0.0,0.0,0.0,True,8897,01,G,P
+8442_01,Mars,False,TRAPPIST-1e,32.0,False,857.0,158.0,0.0,33.0,0.0,False,8442,01,E,P
+6639_01,Earth,True,PSO J318.5-22,18.0,False,0.0,0.0,0.0,0.0,0.0,True,6639,01,G,P
+8828_01,Earth,False,55 Cancri e,19.0,False,0.0,6.0,0.0,0.0,1179.0,True,8828,01,F,S
+1500_03,Earth,False,55 Cancri e,17.0,False,0.0,55.0,913.0,0.0,55.0,True,1500,03,G,S
+5148_02,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,5148,02,G,P
+3470_02,Earth,True,55 Cancri e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,3470,02,G,S
+5545_03,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,5545,03,G,S
+4881_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,4881,01,E,S
+3955_01,Earth,True,TRAPPIST-1e,45.0,False,0.0,0.0,0.0,0.0,0.0,True,3955,01,G,S
+1581_01,Mars,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,1581,01,F,P
+8977_01,Mars,False,55 Cancri e,51.0,False,324.0,0.0,563.0,119.0,0.0,False,8977,01,D,S
+4790_01,Europa,False,TRAPPIST-1e,54.0,True,0.0,2853.0,0.0,0.0,1666.0,False,4790,01,B,S
+3605_01,Earth,True,55 Cancri e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,3605,01,G,P
+1371_01,Mars,False,TRAPPIST-1e,25.0,False,591.0,466.0,0.0,0.0,0.0,False,1371,01,D,P
+3204_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,1653.0,7.0,227.0,1457.0,False,3204,01,A,P
+8314_02,Earth,False,55 Cancri e,29.0,True,0.0,2949.0,0.0,2.0,654.0,True,8314,02,D,S
+0761_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,3879.0,0.0,48.0,67.0,True,0761,01,C,P
+0531_01,Earth,True,55 Cancri e,1.0,False,0.0,0.0,0.0,0.0,0.0,False,0531,01,G,P
+6784_01,Earth,False,55 Cancri e,60.0,False,0.0,0.0,0.0,8.0,698.0,False,6784,01,G,S
+2022_01,Earth,False,PSO J318.5-22,36.0,False,0.0,809.0,0.0,86.0,0.0,False,2022,01,F,S
+2870_01,Earth,False,TRAPPIST-1e,59.0,False,0.0,0.0,1.0,920.0,1.0,True,2870,01,G,S
+1956_02,Mars,False,PSO J318.5-22,44.0,False,708.0,0.0,5.0,0.0,74.0,True,1956,02,D,S
+6730_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,6.0,791.0,49.0,0.0,True,6730,01,G,S
+6816_01,Earth,True,55 Cancri e,3.0,False,0.0,0.0,0.0,0.0,0.0,False,6816,01,G,P
+6452_03,Earth,True,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,6452,03,G,P
+7919_01,Earth,False,TRAPPIST-1e,21.0,False,90.0,0.0,817.0,0.0,0.0,False,7919,01,G,P
+1775_01,Earth,False,TRAPPIST-1e,43.0,False,0.0,0.0,870.0,0.0,14.0,True,1775,01,G,S
+1051_01,Earth,False,TRAPPIST-1e,21.0,False,2.0,447.0,81.0,74.0,0.0,False,1051,01,F,S
+1057_01,Europa,True,55 Cancri e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,1057,01,C,P
+0222_03,Mars,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,0222,03,E,S
+6654_02,Earth,True,55 Cancri e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,6654,02,G,S
+7875_01,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,7875,01,B,S
+2310_03,Europa,False,TRAPPIST-1e,59.0,False,0.0,2210.0,0.0,4085.0,11.0,False,2310,03,D,P
+5950_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,5.0,0.0,64.0,0.0,False,5950,01,E,P
+2512_01,Europa,False,55 Cancri e,33.0,False,0.0,8759.0,0.0,2788.0,4513.0,False,2512,01,C,S
+0099_01,Earth,False,PSO J318.5-22,23.0,False,311.0,427.0,526.0,37.0,0.0,False,0099,01,F,P
+7596_02,Europa,True,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,True,7596,02,C,S
+0642_05,Europa,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,0642,05,C,S
+7498_01,Mars,False,TRAPPIST-1e,68.0,True,523.0,0.0,859.0,201.0,782.0,False,7498,01,F,P
+6787_07,Earth,False,TRAPPIST-1e,26.0,False,113.0,38.0,0.0,0.0,630.0,False,6787,07,F,P
+0564_03,Europa,False,TRAPPIST-1e,28.0,False,0.0,410.0,2.0,1354.0,3695.0,False,0564,03,B,P
+7019_01,Earth,False,TRAPPIST-1e,31.0,False,0.0,0.0,717.0,0.0,0.0,False,7019,01,F,P
+5303_04,Earth,True,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,5303,04,G,P
+7584_01,Europa,False,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,7584,01,B,S
+1141_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,1141,01,G,S
+6609_01,Mars,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,False,6609,01,E,P
+0431_01,Mars,True,TRAPPIST-1e,43.0,False,0.0,0.0,0.0,0.0,0.0,True,0431,01,F,P
+8472_01,Earth,True,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,False,8472,01,G,P
+4549_01,Earth,False,TRAPPIST-1e,42.0,False,0.0,1.0,0.0,17.0,1601.0,False,4549,01,E,S
+8871_01,Earth,False,TRAPPIST-1e,33.0,False,0.0,116.0,412.0,379.0,0.0,True,8871,01,G,S
+4030_05,Earth,False,TRAPPIST-1e,8.0,False,0.0,0.0,0.0,0.0,0.0,False,4030,05,G,S
+8369_01,Mars,True,TRAPPIST-1e,61.0,False,0.0,0.0,0.0,0.0,0.0,True,8369,01,F,S
+4923_01,Mars,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,4923,01,F,S
+5353_01,Europa,True,55 Cancri e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,5353,01,B,S
+0164_01,Earth,False,TRAPPIST-1e,57.0,False,50.0,1688.0,0.0,0.0,135.0,True,0164,01,G,S
+8226_01,Mars,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,8226,01,F,S
+7208_01,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,7208,01,G,P
+0282_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,918.0,0.0,0.0,0.0,True,0282,01,F,S
+6782_01,Earth,False,PSO J318.5-22,15.0,False,0.0,0.0,533.0,72.0,0.0,False,6782,01,F,S
+8878_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,906.0,False,8878,01,E,P
+6854_01,Mars,False,TRAPPIST-1e,23.0,False,3211.0,4.0,243.0,0.0,0.0,False,6854,01,E,P
+8779_01,Earth,False,55 Cancri e,21.0,False,2.0,0.0,0.0,634.0,0.0,False,8779,01,G,S
+3103_01,Europa,False,TRAPPIST-1e,52.0,True,0.0,7452.0,0.0,1158.0,7979.0,False,3103,01,B,P
+6218_02,Earth,False,TRAPPIST-1e,36.0,False,1603.0,0.0,2.0,87.0,0.0,False,6218,02,E,S
+4822_01,Mars,True,55 Cancri e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,4822,01,F,P
+6238_01,Mars,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,6238,01,F,S
+3608_02,Europa,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,3608,02,D,P
+3337_03,Europa,False,TRAPPIST-1e,32.0,False,0.0,0.0,7.0,3653.0,226.0,False,3337,03,B,S
+4422_01,Europa,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,4422,01,B,S
+3363_03,Earth,False,PSO J318.5-22,5.0,False,0.0,0.0,0.0,0.0,0.0,False,3363,03,G,P
+9089_01,Earth,False,TRAPPIST-1e,42.0,False,866.0,0.0,16.0,0.0,0.0,False,9089,01,G,S
+6324_03,Earth,False,TRAPPIST-1e,40.0,False,1.0,0.0,895.0,10.0,0.0,True,6324,03,G,S
+7013_01,Earth,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,7013,01,G,S
+1322_01,Earth,True,TRAPPIST-1e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,1322,01,G,P
+4367_01,Earth,True,55 Cancri e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,4367,01,G,S
+7059_01,Earth,True,TRAPPIST-1e,52.0,False,0.0,0.0,0.0,0.0,0.0,True,7059,01,G,S
+5133_01,Earth,False,55 Cancri e,36.0,False,0.0,0.0,846.0,0.0,0.0,True,5133,01,G,P
+5780_01,Europa,False,TRAPPIST-1e,33.0,False,2233.0,6408.0,0.0,23.0,273.0,True,5780,01,B,P
+9270_01,Earth,True,55 Cancri e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,9270,01,G,S
+5179_01,Europa,True,55 Cancri e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,5179,01,C,P
+5303_01,Earth,False,TRAPPIST-1e,9.0,False,0.0,0.0,0.0,0.0,0.0,False,5303,01,G,P
+2158_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,820.0,0.0,45.0,0.0,True,2158,01,F,S
+2458_01,Earth,False,TRAPPIST-1e,21.0,False,31.0,93.0,578.0,0.0,0.0,True,2458,01,F,P
+7258_01,Earth,False,TRAPPIST-1e,43.0,False,473.0,1390.0,0.0,0.0,0.0,True,7258,01,F,P
+1940_01,Mars,False,TRAPPIST-1e,27.0,False,120.0,0.0,1476.0,3.0,0.0,False,1940,01,F,P
+4334_01,Europa,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,4334,01,A,S
+4294_01,Earth,False,TRAPPIST-1e,29.0,False,646.0,91.0,13.0,0.0,0.0,True,4294,01,G,S
+3795_01,Europa,True,55 Cancri e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,3795,01,C,S
+8573_02,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,8573,02,G,S
+6824_01,Earth,False,TRAPPIST-1e,58.0,False,0.0,0.0,0.0,444.0,0.0,True,6824,01,G,S
+0976_01,Earth,True,TRAPPIST-1e,20.0,False,0.0,0.0,0.0,0.0,0.0,False,0976,01,G,S
+1384_04,Earth,False,TRAPPIST-1e,41.0,False,338.0,0.0,377.0,2.0,86.0,True,1384,04,F,S
+6585_02,Earth,False,TRAPPIST-1e,18.0,False,289.0,1809.0,3.0,2.0,2.0,True,6585,02,F,S
+6224_01,Earth,False,TRAPPIST-1e,16.0,False,0.0,0.0,60.0,0.0,1963.0,False,6224,01,F,S
+2730_03,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,2730,03,G,S
+6155_01,Earth,False,TRAPPIST-1e,22.0,False,1.0,0.0,10.0,625.0,0.0,False,6155,01,F,S
+8454_01,Earth,False,TRAPPIST-1e,19.0,False,112.0,0.0,265.0,396.0,0.0,False,8454,01,G,S
+3364_01,Europa,False,55 Cancri e,40.0,False,0.0,372.0,7.0,5.0,1467.0,False,3364,01,A,P
+2044_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,634.0,1.0,23.0,True,2044,01,F,S
+8012_03,Mars,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,8012,03,F,S
+7309_01,Mars,False,TRAPPIST-1e,14.0,False,738.0,5.0,297.0,0.0,0.0,False,7309,01,F,P
+4219_02,Mars,False,TRAPPIST-1e,40.0,False,1268.0,0.0,0.0,0.0,0.0,False,4219,02,F,P
+2262_01,Earth,False,55 Cancri e,43.0,False,485.0,4.0,136.0,48.0,0.0,False,2262,01,G,P
+1510_01,Mars,False,TRAPPIST-1e,31.0,False,1226.0,0.0,1.0,0.0,0.0,False,1510,01,F,S
+3714_01,Mars,False,TRAPPIST-1e,45.0,False,48.0,1652.0,761.0,138.0,0.0,False,3714,01,F,S
+2925_01,Mars,False,TRAPPIST-1e,43.0,False,336.0,11.0,796.0,15.0,0.0,True,2925,01,F,P
+6456_01,Earth,False,TRAPPIST-1e,36.0,False,32.0,3.0,657.0,58.0,41.0,False,6456,01,E,P
+0743_01,Earth,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,0743,01,G,S
+5421_01,Earth,False,TRAPPIST-1e,37.0,False,389.0,0.0,1.0,3369.0,3.0,False,5421,01,G,S
+5367_01,Europa,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,5367,01,C,S
+2552_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,1124.0,4.0,0.0,0.0,True,2552,01,F,S
+3040_01,Mars,False,TRAPPIST-1e,32.0,False,2616.0,0.0,2.0,5.0,0.0,False,3040,01,F,S
+0320_02,Earth,False,TRAPPIST-1e,21.0,False,0.0,5.0,3.0,0.0,0.0,False,0320,02,G,S
+1625_02,Europa,False,TRAPPIST-1e,29.0,False,0.0,930.0,0.0,2113.0,98.0,False,1625,02,C,P
+6820_01,Earth,False,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,1490.0,0.0,False,6820,01,F,P
+4573_01,Earth,False,TRAPPIST-1e,22.0,False,686.0,45.0,16.0,7.0,4.0,True,4573,01,F,S
+6292_01,Earth,False,PSO J318.5-22,22.0,False,0.0,0.0,0.0,48.0,653.0,True,6292,01,G,S
+7340_01,Europa,False,TRAPPIST-1e,60.0,False,0.0,307.0,0.0,484.0,1967.0,False,7340,01,E,P
+4625_04,Europa,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,4625,04,B,S
+7744_02,Europa,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,7744,02,B,S
+5905_01,Earth,False,TRAPPIST-1e,23.0,False,16.0,687.0,1.0,1.0,0.0,True,5905,01,G,S
+8926_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,3.0,80.0,0.0,True,8926,01,E,P
+6055_01,Europa,False,PSO J318.5-22,29.0,True,3.0,1849.0,0.0,3104.0,1652.0,False,6055,01,C,P
+3402_01,Mars,False,TRAPPIST-1e,21.0,False,2.0,0.0,898.0,148.0,0.0,False,3402,01,E,S
+4344_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,35.0,661.0,0.0,63.0,True,4344,01,F,S
+9274_01,Earth,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,9274,01,G,P
+6674_01,Europa,False,TRAPPIST-1e,29.0,False,0.0,841.0,0.0,1733.0,11.0,False,6674,01,E,P
+7500_01,Earth,False,TRAPPIST-1e,54.0,True,1770.0,7.0,228.0,0.0,0.0,False,7500,01,F,S
+4530_01,Earth,False,TRAPPIST-1e,20.0,False,9.0,0.0,157.0,525.0,0.0,False,4530,01,F,P
+6351_01,Earth,False,55 Cancri e,14.0,False,0.0,973.0,0.0,1.0,0.0,True,6351,01,E,P
+1872_01,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,False,1872,01,E,S
+6539_01,Europa,False,TRAPPIST-1e,44.0,False,0.0,819.0,835.0,266.0,4056.0,False,6539,01,C,S
+6853_01,Europa,False,55 Cancri e,31.0,False,0.0,1604.0,4058.0,4094.0,124.0,False,6853,01,C,P
+7534_01,Earth,False,PSO J318.5-22,40.0,False,420.0,0.0,345.0,1.0,0.0,False,7534,01,F,S
+6015_01,Europa,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,6015,01,B,S
+1451_02,Europa,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,1451,02,C,S
+7723_01,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,7723,01,B,P
+1294_03,Europa,False,TRAPPIST-1e,28.0,True,0.0,0.0,0.0,0.0,0.0,False,1294,03,A,S
+0966_01,Earth,False,TRAPPIST-1e,29.0,False,1377.0,0.0,0.0,167.0,0.0,False,0966,01,F,S
+6402_01,Earth,False,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,False,6402,01,G,P
+0436_02,Earth,False,PSO J318.5-22,56.0,False,46.0,11.0,0.0,622.0,0.0,False,0436,02,G,S
+6065_01,Earth,False,TRAPPIST-1e,19.0,False,3.0,785.0,0.0,0.0,0.0,True,6065,01,E,S
+7289_01,Europa,False,55 Cancri e,52.0,False,360.0,1314.0,8.0,641.0,66.0,True,7289,01,A,P
+1579_01,Earth,False,55 Cancri e,26.0,False,333.0,1819.0,0.0,1.0,0.0,True,1579,01,F,P
+8335_01,Mars,False,TRAPPIST-1e,30.0,False,697.0,0.0,602.0,0.0,0.0,False,8335,01,E,P
+6400_01,Europa,False,55 Cancri e,40.0,False,0.0,1677.0,0.0,109.0,320.0,True,6400,01,A,S
+3966_02,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,1020.0,0.0,0.0,True,3966,02,G,P
+6968_02,Earth,False,PSO J318.5-22,20.0,False,0.0,0.0,0.0,0.0,1318.0,False,6968,02,F,P
+4913_01,Mars,False,TRAPPIST-1e,19.0,False,1301.0,0.0,31.0,1.0,0.0,True,4913,01,F,P
+7483_01,Mars,False,PSO J318.5-22,43.0,False,244.0,0.0,358.0,160.0,800.0,True,7483,01,E,P
+7573_01,Earth,True,PSO J318.5-22,19.0,False,0.0,0.0,0.0,0.0,0.0,False,7573,01,G,P
+3271_01,Earth,True,TRAPPIST-1e,51.0,False,0.0,0.0,0.0,0.0,0.0,False,3271,01,G,P
+2560_03,Earth,False,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,False,2560,03,G,P
+3771_01,Europa,False,TRAPPIST-1e,28.0,False,80.0,828.0,0.0,4494.0,4269.0,False,3771,01,B,P
+3699_03,Europa,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,3699,03,C,P
+4305_02,Earth,True,PSO J318.5-22,4.0,False,0.0,0.0,0.0,0.0,0.0,True,4305,02,G,P
+4508_03,Mars,False,TRAPPIST-1e,25.0,False,1340.0,0.0,8.0,0.0,0.0,False,4508,03,F,P
+4116_01,Earth,False,TRAPPIST-1e,21.0,False,40.0,0.0,736.0,0.0,0.0,True,4116,01,F,S
+3909_01,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,3909,01,C,S
+2137_03,Mars,False,55 Cancri e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,2137,03,F,P
+8156_01,Earth,False,PSO J318.5-22,53.0,False,90.0,29.0,102.0,244.0,56.0,False,8156,01,G,P
+2432_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,79.0,0.0,0.0,False,2432,01,F,P
+7097_02,Europa,False,TRAPPIST-1e,14.0,False,0.0,3124.0,40.0,219.0,189.0,False,7097,02,A,P
+3484_02,Earth,False,PSO J318.5-22,62.0,False,3.0,0.0,2908.0,0.0,0.0,True,3484,02,F,P
+1440_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,1826.0,39.0,11.0,649.0,False,1440,01,F,S
+2523_01,Europa,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,2523,01,B,P
+8081_01,Europa,False,55 Cancri e,39.0,False,2.0,15450.0,336.0,1.0,904.0,True,8081,01,D,P
+0205_01,Earth,False,TRAPPIST-1e,29.0,False,0.0,2.0,66.0,0.0,705.0,False,0205,01,G,S
+2709_03,Mars,False,TRAPPIST-1e,33.0,False,361.0,0.0,381.0,1622.0,0.0,False,2709,03,F,S
+1310_01,Europa,False,TRAPPIST-1e,57.0,False,0.0,987.0,1.0,4948.0,53.0,False,1310,01,C,S
+3713_01,Europa,True,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,True,3713,01,C,S
+8646_03,Europa,True,TRAPPIST-1e,55.0,False,0.0,0.0,0.0,0.0,0.0,True,8646,03,C,S
+5327_01,Europa,False,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,False,5327,01,B,P
+8341_01,Earth,False,TRAPPIST-1e,37.0,False,477.0,0.0,167.0,0.0,46.0,False,8341,01,F,S
+0503_02,Mars,False,TRAPPIST-1e,43.0,False,1821.0,0.0,47.0,29.0,0.0,False,0503,02,F,S
+8581_01,Europa,True,TRAPPIST-1e,25.0,True,0.0,0.0,0.0,0.0,0.0,True,8581,01,C,S
+8983_01,Earth,False,TRAPPIST-1e,47.0,False,42.0,509.0,0.0,0.0,1057.0,False,8983,01,E,P
+0310_01,Europa,False,TRAPPIST-1e,67.0,False,0.0,230.0,0.0,4476.0,241.0,False,0310,01,F,S
+0199_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,False,0199,01,G,S
+8663_02,Earth,True,55 Cancri e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,8663,02,G,S
+5706_02,Earth,False,TRAPPIST-1e,9.0,False,0.0,0.0,0.0,0.0,0.0,True,5706,02,G,S
+6443_07,Earth,True,TRAPPIST-1e,5.0,False,0.0,0.0,0.0,0.0,0.0,True,6443,07,G,S
+7572_01,Earth,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,False,7572,01,G,S
+5111_02,Europa,False,TRAPPIST-1e,28.0,False,29.0,394.0,0.0,712.0,4360.0,False,5111,02,B,P
+7188_02,Europa,False,TRAPPIST-1e,28.0,False,0.0,2896.0,46.0,5248.0,8169.0,False,7188,02,C,P
+5552_03,Mars,False,TRAPPIST-1e,60.0,False,51.0,10.0,754.0,1412.0,137.0,False,5552,03,F,P
+2179_01,Europa,False,TRAPPIST-1e,30.0,False,437.0,3585.0,0.0,4488.0,281.0,False,2179,01,C,S
+5435_01,Mars,False,TRAPPIST-1e,50.0,False,846.0,0.0,280.0,280.0,0.0,False,5435,01,F,P
+6918_01,Earth,True,PSO J318.5-22,29.0,False,0.0,0.0,0.0,0.0,0.0,True,6918,01,G,S
+0011_01,Earth,False,TRAPPIST-1e,28.0,False,8.0,974.0,12.0,2.0,7.0,True,0011,01,F,P
+4856_01,Earth,False,TRAPPIST-1e,39.0,False,12.0,8.0,0.0,4.0,753.0,True,4856,01,F,S
+5408_02,Mars,False,TRAPPIST-1e,16.0,False,2116.0,0.0,350.0,0.0,901.0,False,5408,02,D,P
+0005_01,Earth,False,PSO J318.5-22,44.0,False,0.0,483.0,0.0,291.0,0.0,True,0005,01,F,P
+1375_02,Earth,False,TRAPPIST-1e,19.0,False,0.0,3.0,946.0,0.0,0.0,False,1375,02,F,S
+8457_01,Earth,False,TRAPPIST-1e,23.0,False,29.0,0.0,0.0,332.0,270.0,False,8457,01,F,S
+0078_01,Europa,False,TRAPPIST-1e,38.0,False,0.0,5840.0,0.0,321.0,9654.0,False,0078,01,C,S
+1708_01,Earth,False,PSO J318.5-22,70.0,False,0.0,3.0,1.0,2.0,1290.0,False,1708,01,F,P
+8231_01,Earth,False,TRAPPIST-1e,33.0,False,201.0,819.0,0.0,0.0,0.0,True,8231,01,G,S
+6363_07,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,False,6363,07,G,P
+3642_01,Earth,False,TRAPPIST-1e,46.0,False,105.0,335.0,0.0,72.0,388.0,False,3642,01,F,P
+3641_03,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,3641,03,F,S
+2092_05,Mars,False,TRAPPIST-1e,22.0,False,2300.0,0.0,22.0,256.0,0.0,False,2092,05,D,S
+1826_01,Earth,False,55 Cancri e,16.0,False,0.0,231.0,569.0,2.0,0.0,False,1826,01,F,S
+8509_01,Earth,False,TRAPPIST-1e,43.0,False,21.0,0.0,863.0,0.0,0.0,False,8509,01,G,S
+7186_02,Europa,False,TRAPPIST-1e,32.0,False,0.0,1369.0,29.0,662.0,22.0,False,7186,02,E,P
+6578_01,Mars,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,False,6578,01,E,S
+1945_01,Earth,False,TRAPPIST-1e,15.0,False,0.0,0.0,787.0,0.0,0.0,False,1945,01,E,P
+9159_01,Earth,False,TRAPPIST-1e,41.0,False,169.0,0.0,516.0,0.0,52.0,True,9159,01,F,P
+8587_01,Earth,False,TRAPPIST-1e,25.0,False,637.0,0.0,89.0,312.0,2.0,False,8587,01,F,P
+0444_01,Mars,False,TRAPPIST-1e,32.0,True,2484.0,429.0,102.0,0.0,0.0,False,0444,01,D,P
+4330_01,Mars,False,55 Cancri e,28.0,False,427.0,0.0,754.0,0.0,0.0,True,4330,01,D,S
+6066_02,Europa,False,55 Cancri e,55.0,False,8142.0,8.0,0.0,1481.0,0.0,False,6066,02,C,S
+1045_01,Europa,False,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,False,1045,01,C,P
+3205_01,Earth,True,55 Cancri e,55.0,False,0.0,0.0,0.0,0.0,0.0,True,3205,01,G,S
+4538_01,Earth,False,TRAPPIST-1e,44.0,False,0.0,121.0,0.0,748.0,0.0,False,4538,01,F,P
+7678_01,Earth,False,TRAPPIST-1e,42.0,False,1132.0,0.0,0.0,77.0,608.0,False,7678,01,G,P
+7041_01,Mars,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,7041,01,F,S
+1218_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,2143.0,7.0,False,1218,01,F,P
+7802_01,Mars,False,TRAPPIST-1e,33.0,False,166.0,634.0,419.0,201.0,1178.0,False,7802,01,F,P
+4517_01,Earth,False,TRAPPIST-1e,37.0,False,452.0,0.0,234.0,19.0,1290.0,False,4517,01,F,S
+6892_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,669.0,0.0,1.0,2.0,True,6892,01,F,S
+4958_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,235.0,0.0,474.0,0.0,False,4958,01,G,S
+1700_02,Europa,False,TRAPPIST-1e,64.0,False,0.0,4.0,0.0,6200.0,622.0,False,1700,02,B,S
+0504_01,Europa,True,55 Cancri e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,0504,01,B,S
+0378_06,Europa,False,TRAPPIST-1e,33.0,False,0.0,2491.0,6.0,1173.0,1059.0,False,0378,06,B,S
+3243_01,Earth,False,55 Cancri e,10.0,False,0.0,0.0,0.0,0.0,0.0,False,3243,01,G,S
+1748_03,Earth,False,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,1748,03,G,P
+5949_01,Mars,False,TRAPPIST-1e,19.0,False,758.0,425.0,0.0,0.0,0.0,False,5949,01,D,S
+8175_01,Europa,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,8175,01,C,S
+0883_01,Earth,False,TRAPPIST-1e,13.0,False,875.0,5.0,10.0,18.0,0.0,False,0883,01,G,P
+2321_01,Earth,True,PSO J318.5-22,25.0,False,0.0,0.0,0.0,0.0,0.0,True,2321,01,G,S
+9008_02,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,False,9008,02,F,S
+6020_03,Earth,False,TRAPPIST-1e,10.0,False,0.0,0.0,0.0,0.0,0.0,False,6020,03,G,P
+5886_01,Mars,False,TRAPPIST-1e,24.0,False,10.0,49.0,0.0,1497.0,10.0,False,5886,01,F,P
+5941_01,Earth,False,TRAPPIST-1e,27.0,False,72.0,914.0,0.0,0.0,7.0,True,5941,01,E,S
+4172_01,Mars,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,4172,01,F,P
+2187_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,236.0,0.0,1149.0,0.0,False,2187,01,F,P
+0502_01,Mars,False,TRAPPIST-1e,22.0,False,10.0,0.0,817.0,471.0,0.0,False,0502,01,F,S
+5645_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,117.0,2134.0,0.0,0.0,True,5645,01,F,S
+3061_02,Earth,False,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,1745.0,72.0,False,3061,02,G,P
+5885_07,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,1818.0,False,5885,07,G,S
+1387_01,Mars,False,TRAPPIST-1e,31.0,False,1088.0,0.0,280.0,0.0,0.0,False,1387,01,E,P
+1197_01,Europa,False,55 Cancri e,32.0,True,0.0,122.0,3700.0,337.0,1388.0,False,1197,01,B,P
+7069_03,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,7069,03,G,S
+7193_01,Earth,False,TRAPPIST-1e,35.0,False,150.0,0.0,96.0,638.0,0.0,True,7193,01,F,S
+5258_01,Europa,False,TRAPPIST-1e,70.0,False,241.0,1065.0,0.0,2290.0,2.0,True,5258,01,C,S
+6887_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,326.0,31.0,5.0,545.0,False,6887,01,G,S
+4225_01,Mars,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,False,4225,01,E,P
+3386_01,Mars,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,True,3386,01,F,S
+0796_01,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,0796,01,D,S
+2609_01,Earth,True,PSO J318.5-22,27.0,False,0.0,0.0,0.0,0.0,0.0,True,2609,01,G,S
+6641_02,Europa,True,55 Cancri e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,6641,02,C,S
+7098_01,Earth,False,TRAPPIST-1e,35.0,False,3.0,0.0,651.0,0.0,78.0,True,7098,01,F,S
+4128_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,4128,02,F,P
+0020_05,Earth,True,PSO J318.5-22,1.0,False,0.0,0.0,0.0,0.0,0.0,False,0020,05,E,S
+9136_01,Earth,False,TRAPPIST-1e,27.0,False,6.0,0.0,0.0,800.0,3.0,False,9136,01,G,S
+7776_01,Europa,False,TRAPPIST-1e,57.0,False,0.0,412.0,0.0,5491.0,234.0,False,7776,01,D,P
+1939_01,Mars,False,TRAPPIST-1e,57.0,True,975.0,0.0,295.0,39.0,0.0,False,1939,01,F,P
+4208_01,Mars,False,55 Cancri e,37.0,False,326.0,0.0,455.0,2.0,0.0,False,4208,01,D,P
+0233_01,Mars,False,TRAPPIST-1e,32.0,False,56.0,0.0,256.0,1438.0,0.0,False,0233,01,F,S
+1211_03,Earth,True,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,1211,03,G,S
+7872_06,Earth,False,PSO J318.5-22,7.0,False,0.0,0.0,0.0,0.0,0.0,True,7872,06,G,P
+2251_02,Europa,False,TRAPPIST-1e,58.0,False,2.0,1.0,14.0,2.0,1153.0,False,2251,02,A,S
+2219_01,Earth,True,55 Cancri e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,2219,01,F,S
+8148_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,508.0,0.0,44.0,257.0,False,8148,01,G,P
+0408_01,Mars,False,TRAPPIST-1e,35.0,False,1134.0,113.0,52.0,0.0,0.0,False,0408,01,E,P
+0407_03,Earth,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,False,0407,03,G,P
+7191_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,0.0,766.0,0.0,0.0,False,7191,01,F,P
+4266_01,Earth,True,PSO J318.5-22,18.0,False,0.0,0.0,0.0,0.0,0.0,True,4266,01,G,S
+3384_03,Earth,True,55 Cancri e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,3384,03,G,P
+1195_01,Earth,False,55 Cancri e,28.0,False,2.0,558.0,0.0,0.0,0.0,True,1195,01,F,P
+8427_01,Earth,True,PSO J318.5-22,17.0,False,0.0,0.0,0.0,0.0,0.0,False,8427,01,G,P
+7181_01,Mars,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,7181,01,F,P
+2798_01,Europa,False,TRAPPIST-1e,37.0,False,6.0,437.0,0.0,54.0,3030.0,False,2798,01,A,P
+7606_01,Mars,True,TRAPPIST-1e,54.0,False,0.0,0.0,0.0,0.0,0.0,True,7606,01,F,S
+2798_02,Europa,True,55 Cancri e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,2798,02,A,P
+2011_01,Earth,True,PSO J318.5-22,46.0,False,0.0,0.0,0.0,0.0,0.0,False,2011,01,G,S
+5406_01,Earth,False,PSO J318.5-22,22.0,False,2.0,46.0,0.0,483.0,67.0,False,5406,01,F,S
+0568_02,Europa,True,55 Cancri e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,0568,02,D,S
+3699_01,Europa,True,55 Cancri e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,3699,01,C,P
+7472_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,7472,01,F,S
+5297_01,Earth,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,5297,01,G,P
+1766_01,Earth,False,55 Cancri e,21.0,False,112.0,0.0,0.0,0.0,1333.0,False,1766,01,F,S
+5827_01,Earth,False,TRAPPIST-1e,53.0,False,0.0,68.0,0.0,920.0,4.0,True,5827,01,G,S
+0583_03,Mars,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,0583,03,F,S
+5088_01,Earth,False,55 Cancri e,22.0,False,0.0,0.0,0.0,1600.0,168.0,True,5088,01,F,S
+6095_01,Mars,False,TRAPPIST-1e,29.0,False,3564.0,0.0,802.0,0.0,0.0,False,6095,01,D,P
+8641_03,Mars,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,8641,03,F,S
+6111_02,Europa,False,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,4588.0,0.0,False,6111,02,A,P
+0956_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,631.0,0.0,5.0,0.0,True,0956,01,E,S
+2361_02,Earth,False,TRAPPIST-1e,29.0,False,0.0,0.0,792.0,0.0,0.0,True,2361,02,F,P
+3814_01,Europa,True,TRAPPIST-1e,57.0,False,0.0,0.0,0.0,0.0,0.0,True,3814,01,D,P
+1082_01,Mars,False,TRAPPIST-1e,33.0,False,694.0,0.0,60.0,564.0,0.0,False,1082,01,F,S
+2498_01,Earth,False,TRAPPIST-1e,14.0,False,148.0,0.0,34.0,808.0,0.0,False,2498,01,E,S
+4720_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,681.0,51.0,131.0,1.0,True,4720,01,F,S
+2908_01,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,2908,01,G,S
+3297_01,Earth,False,TRAPPIST-1e,64.0,False,313.0,782.0,8.0,0.0,0.0,False,3297,01,F,P
+8469_01,Earth,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,8469,01,G,S
+3631_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,484.0,344.0,False,3631,01,F,P
+2519_01,Earth,False,TRAPPIST-1e,24.0,False,172.0,775.0,344.0,0.0,0.0,True,2519,01,F,S
+0930_02,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,0930,02,G,P
+0498_02,Europa,True,55 Cancri e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,0498,02,B,S
+4001_05,Earth,False,TRAPPIST-1e,34.0,False,0.0,847.0,14.0,0.0,0.0,True,4001,05,F,S
+2141_01,Earth,False,55 Cancri e,66.0,False,0.0,0.0,1610.0,0.0,0.0,True,2141,01,E,P
+7993_02,Europa,True,55 Cancri e,47.0,True,0.0,0.0,0.0,0.0,0.0,True,7993,02,A,S
+1615_03,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,1615,03,G,P
+5602_02,Europa,False,55 Cancri e,18.0,False,0.0,3268.0,0.0,436.0,342.0,True,5602,02,B,P
+0082_02,Mars,True,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,0082,02,F,P
+4273_01,Earth,False,PSO J318.5-22,19.0,False,0.0,2.0,0.0,669.0,0.0,False,4273,01,F,P
+0220_03,Earth,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,False,0220,03,G,P
+5165_01,Earth,False,TRAPPIST-1e,63.0,False,0.0,281.0,94.0,0.0,270.0,True,5165,01,F,S
+3328_01,Earth,False,TRAPPIST-1e,34.0,False,578.0,0.0,0.0,0.0,323.0,False,3328,01,F,P
+3380_01,Earth,False,55 Cancri e,23.0,False,664.0,17.0,0.0,0.0,0.0,False,3380,01,F,P
+9163_01,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,9163,01,G,S
+2619_01,Earth,False,55 Cancri e,17.0,False,2000.0,0.0,0.0,0.0,0.0,False,2619,01,F,S
+8830_01,Mars,False,TRAPPIST-1e,29.0,False,230.0,0.0,1404.0,464.0,0.0,False,8830,01,E,S
+3259_01,Earth,False,TRAPPIST-1e,20.0,False,508.0,0.0,1.0,1372.0,0.0,False,3259,01,G,P
+1891_01,Mars,True,TRAPPIST-1e,52.0,False,0.0,0.0,0.0,0.0,0.0,False,1891,01,E,S
+6213_01,Earth,False,55 Cancri e,25.0,False,258.0,0.0,306.0,311.0,24.0,True,6213,01,F,P
+1112_01,Europa,False,55 Cancri e,40.0,False,0.0,4076.0,6124.0,58.0,100.0,True,1112,01,B,P
+8007_01,Earth,False,TRAPPIST-1e,26.0,False,0.0,0.0,1.0,886.0,0.0,False,8007,01,G,P
+5716_01,Earth,False,PSO J318.5-22,29.0,False,0.0,173.0,0.0,0.0,1155.0,True,5716,01,F,S
+4704_01,Europa,False,55 Cancri e,30.0,False,818.0,44.0,2.0,2956.0,2311.0,False,4704,01,D,P
+4956_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,4956,01,G,S
+5960_02,Europa,False,TRAPPIST-1e,29.0,False,3215.0,1211.0,4.0,7.0,417.0,True,5960,02,C,S
+0257_02,Mars,True,TRAPPIST-1e,60.0,False,0.0,0.0,0.0,0.0,0.0,True,0257,02,F,S
+6471_01,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,6471,01,G,S
+6805_01,Europa,False,TRAPPIST-1e,50.0,False,52.0,996.0,0.0,700.0,1.0,False,6805,01,E,S
+5705_01,Earth,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,5705,01,G,S
+3483_01,Earth,False,PSO J318.5-22,31.0,False,0.0,627.0,1.0,0.0,13.0,False,3483,01,F,P
+2810_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,2810,01,G,P
+2691_01,Earth,False,TRAPPIST-1e,31.0,False,0.0,243.0,1.0,559.0,0.0,False,2691,01,F,P
+2234_01,Mars,True,55 Cancri e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,2234,01,F,P
+7271_01,Earth,False,55 Cancri e,21.0,False,61.0,201.0,222.0,161.0,60.0,False,7271,01,G,P
+2732_02,Earth,False,55 Cancri e,6.0,False,0.0,0.0,0.0,0.0,0.0,False,2732,02,G,S
+9185_01,Earth,False,TRAPPIST-1e,43.0,False,698.0,94.0,0.0,0.0,0.0,True,9185,01,E,P
+3866_01,Earth,False,TRAPPIST-1e,43.0,False,0.0,0.0,7.0,0.0,963.0,False,3866,01,F,P
+0499_01,Mars,True,55 Cancri e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,0499,01,F,S
+0938_01,Earth,False,TRAPPIST-1e,24.0,False,174.0,0.0,0.0,630.0,0.0,False,0938,01,F,S
+3424_01,Earth,False,TRAPPIST-1e,37.0,False,190.0,0.0,2.0,799.0,0.0,False,3424,01,E,S
+0899_02,Earth,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,False,0899,02,G,P
+6130_01,Europa,False,55 Cancri e,33.0,True,0.0,3095.0,0.0,197.0,40.0,True,6130,01,C,P
+8328_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,False,8328,01,G,P
+2041_01,Earth,True,TRAPPIST-1e,64.0,False,0.0,0.0,0.0,0.0,0.0,True,2041,01,G,P
+9131_02,Europa,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,9131,02,C,P
+6067_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,44.0,1721.0,False,6067,01,G,P
+5476_01,Earth,False,TRAPPIST-1e,49.0,False,1020.0,0.0,2.0,2.0,0.0,True,5476,01,G,S
+1088_01,Earth,True,PSO J318.5-22,20.0,False,0.0,0.0,0.0,0.0,0.0,False,1088,01,G,S
+7051_01,Mars,False,TRAPPIST-1e,39.0,False,42.0,0.0,352.0,1.0,369.0,False,7051,01,D,P
+3180_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,1.0,379.0,0.0,336.0,False,3180,01,F,P
+0454_01,Europa,False,55 Cancri e,28.0,True,5.0,4288.0,0.0,745.0,5.0,True,0454,01,B,S
+3539_01,Earth,False,TRAPPIST-1e,31.0,False,1.0,110.0,274.0,27.0,376.0,False,3539,01,E,S
+7418_01,Mars,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,7418,01,F,P
+8016_01,Earth,False,TRAPPIST-1e,15.0,False,0.0,10.0,0.0,595.0,381.0,False,8016,01,E,S
+2026_01,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,2026,01,G,S
+8203_02,Europa,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,8203,02,C,S
+9205_01,Europa,True,55 Cancri e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,9205,01,B,P
+7872_05,Earth,True,TRAPPIST-1e,1.0,False,0.0,0.0,0.0,0.0,0.0,True,7872,05,G,P
+5009_01,Mars,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,5009,01,F,P
+0147_01,Earth,True,TRAPPIST-1e,50.0,False,0.0,0.0,0.0,0.0,0.0,True,0147,01,G,S
+6388_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,826.0,True,6388,01,G,P
+5777_01,Earth,False,PSO J318.5-22,46.0,False,559.0,25.0,0.0,22.0,765.0,False,5777,01,F,P
+8637_03,Mars,False,TRAPPIST-1e,17.0,False,330.0,1.0,967.0,0.0,0.0,False,8637,03,E,P
+2150_01,Earth,True,PSO J318.5-22,38.0,False,0.0,0.0,0.0,0.0,0.0,False,2150,01,G,P
+1362_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,1268.0,0.0,119.0,2.0,False,1362,01,F,S
+1058_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,27.0,53.0,677.0,False,1058,01,F,S
+8762_01,Earth,False,TRAPPIST-1e,30.0,False,32.0,180.0,497.0,0.0,99.0,True,8762,01,G,S
+4332_01,Earth,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,4332,01,G,S
+7027_01,Earth,False,TRAPPIST-1e,23.0,False,26.0,266.0,404.0,0.0,0.0,True,7027,01,E,P
+5585_01,Earth,False,PSO J318.5-22,22.0,False,688.0,5.0,80.0,0.0,0.0,False,5585,01,G,P
+2055_03,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,2055,03,G,P
+6509_01,Earth,False,PSO J318.5-22,23.0,False,601.0,0.0,113.0,0.0,39.0,True,6509,01,F,S
+1287_01,Mars,True,TRAPPIST-1e,1.0,False,0.0,0.0,0.0,0.0,0.0,True,1287,01,F,P
+9071_01,Earth,False,55 Cancri e,22.0,False,0.0,0.0,1072.0,46.0,3.0,False,9071,01,F,P
+4256_07,Earth,False,TRAPPIST-1e,29.0,False,13.0,0.0,664.0,74.0,101.0,False,4256,07,G,P
+0537_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,5.0,0.0,320.0,352.0,False,0537,01,G,P
+7649_01,Earth,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,7649,01,G,S
+4664_01,Earth,False,TRAPPIST-1e,38.0,False,182.0,776.0,3.0,33.0,0.0,False,4664,01,E,S
+3142_02,Mars,False,TRAPPIST-1e,32.0,False,1087.0,0.0,71.0,0.0,0.0,False,3142,02,F,S
+6977_01,Earth,True,PSO J318.5-22,20.0,False,0.0,0.0,0.0,0.0,0.0,True,6977,01,G,S
+5538_01,Mars,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,5538,01,F,P
+6302_03,Earth,False,TRAPPIST-1e,8.0,False,0.0,0.0,0.0,0.0,0.0,True,6302,03,G,P
+5337_01,Mars,False,TRAPPIST-1e,40.0,False,286.0,0.0,2299.0,12.0,0.0,True,5337,01,F,S
+5885_05,Earth,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,5885,05,G,S
+6490_03,Europa,False,55 Cancri e,27.0,False,0.0,6924.0,849.0,149.0,1166.0,True,6490,03,C,P
+8333_01,Europa,False,55 Cancri e,33.0,False,988.0,0.0,0.0,2274.0,3098.0,False,8333,01,C,S
+5299_01,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,5299,01,G,S
+3846_01,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,3846,01,G,P
+2143_02,Earth,True,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,False,2143,02,G,S
+7902_01,Earth,False,TRAPPIST-1e,60.0,False,0.0,0.0,0.0,0.0,0.0,False,7902,01,G,P
+0776_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,2.0,1399.0,0.0,18.0,True,0776,01,F,P
+5874_01,Earth,True,PSO J318.5-22,51.0,False,0.0,0.0,0.0,0.0,0.0,True,5874,01,G,S
+8137_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,297.0,0.0,588.0,23.0,False,8137,01,G,P
+6594_01,Earth,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,6594,01,G,P
+6029_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,30.0,20.0,0.0,941.0,False,6029,01,E,S
+3050_01,Europa,False,TRAPPIST-1e,25.0,False,1586.0,2342.0,947.0,1.0,276.0,True,3050,01,E,P
+0712_02,Mars,False,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,0712,02,F,P
+3262_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,632.0,0.0,0.0,0.0,False,3262,01,F,P
+7696_02,Mars,False,TRAPPIST-1e,37.0,False,1000.0,0.0,80.0,40.0,0.0,False,7696,02,F,P
+1968_01,Earth,True,PSO J318.5-22,38.0,False,0.0,0.0,0.0,0.0,0.0,True,1968,01,G,P
+2117_01,Europa,False,TRAPPIST-1e,31.0,False,0.0,8718.0,0.0,13036.0,267.0,False,2117,01,F,S
+5343_01,Mars,False,TRAPPIST-1e,17.0,False,13.0,0.0,565.0,367.0,1.0,False,5343,01,E,P
+9043_01,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,9043,01,F,P
+5998_01,Earth,False,TRAPPIST-1e,30.0,False,477.0,0.0,8.0,0.0,323.0,True,5998,01,G,S
+2270_01,Mars,False,TRAPPIST-1e,46.0,False,171.0,0.0,1257.0,5.0,0.0,True,2270,01,F,P
+5938_02,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,5938,02,G,S
+3945_01,Earth,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,False,3945,01,G,P
+0071_01,Earth,False,TRAPPIST-1e,17.0,False,16.0,2165.0,0.0,0.0,52.0,False,0071,01,F,P
+0596_01,Mars,False,TRAPPIST-1e,46.0,False,21.0,0.0,2155.0,422.0,0.0,True,0596,01,F,P
+6039_02,Earth,False,TRAPPIST-1e,32.0,False,3.0,0.0,0.0,0.0,757.0,False,6039,02,F,S
+7665_01,Earth,True,TRAPPIST-1e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,7665,01,G,P
+3025_01,Earth,False,TRAPPIST-1e,31.0,False,2.0,788.0,0.0,128.0,9.0,True,3025,01,G,S
+2527_01,Earth,True,PSO J318.5-22,38.0,False,0.0,0.0,0.0,0.0,0.0,True,2527,01,G,S
+3067_01,Earth,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,3067,01,G,S
+5023_01,Earth,False,55 Cancri e,36.0,False,0.0,0.0,0.0,474.0,12.0,False,5023,01,G,P
+8271_01,Earth,False,TRAPPIST-1e,19.0,False,29.0,2633.0,0.0,0.0,124.0,True,8271,01,F,S
+8623_01,Earth,False,TRAPPIST-1e,15.0,False,9.0,731.0,85.0,0.0,537.0,False,8623,01,F,S
+8766_01,Mars,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,8766,01,F,P
+2588_01,Earth,False,TRAPPIST-1e,28.0,False,4.0,166.0,743.0,0.0,0.0,True,2588,01,G,P
+8602_03,Earth,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,False,8602,03,G,P
+5729_01,Mars,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,5729,01,F,P
+5067_01,Earth,False,55 Cancri e,36.0,False,0.0,1808.0,0.0,344.0,0.0,True,5067,01,F,S
+5265_01,Earth,False,TRAPPIST-1e,15.0,False,0.0,400.0,0.0,0.0,702.0,False,5265,01,F,P
+8168_08,Earth,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,8168,08,G,S
+1465_01,Earth,False,PSO J318.5-22,63.0,False,356.0,287.0,0.0,0.0,248.0,False,1465,01,G,P
+5768_01,Europa,True,TRAPPIST-1e,54.0,False,0.0,0.0,0.0,0.0,0.0,True,5768,01,B,P
+6893_01,Europa,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,6893,01,B,S
+4030_03,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,4030,03,G,S
+9130_01,Mars,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,9130,01,F,S
+1882_02,Europa,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,1882,02,F,S
+4239_01,Earth,False,TRAPPIST-1e,68.0,False,0.0,1.0,223.0,580.0,0.0,False,4239,01,F,P
+7943_02,Europa,False,PSO J318.5-22,36.0,True,2.0,6504.0,0.0,98.0,4.0,True,7943,02,B,P
+6746_01,Earth,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,6746,01,G,P
+8444_01,Earth,False,TRAPPIST-1e,48.0,False,0.0,1570.0,1.0,0.0,2.0,False,8444,01,F,P
+0693_01,Europa,True,55 Cancri e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,0693,01,F,S
+9192_01,Earth,False,PSO J318.5-22,24.0,False,0.0,599.0,0.0,0.0,0.0,True,9192,01,F,P
+0245_01,Europa,False,55 Cancri e,46.0,False,0.0,3571.0,0.0,0.0,7.0,True,0245,01,C,P
+7233_01,Mars,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,False,7233,01,E,P
+6249_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,1.0,908.0,0.0,0.0,True,6249,01,G,P
+8379_01,Earth,False,TRAPPIST-1e,24.0,False,462.0,0.0,0.0,0.0,240.0,False,8379,01,F,S
+1005_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,0.0,4.0,9.0,773.0,False,1005,01,G,S
+8064_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,8064,02,E,S
+5578_01,Earth,True,55 Cancri e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,5578,01,G,P
+5427_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,5427,01,F,P
+2382_01,Earth,False,55 Cancri e,41.0,False,0.0,33.0,0.0,1324.0,0.0,False,2382,01,F,P
+4842_01,Mars,False,TRAPPIST-1e,23.0,False,2260.0,0.0,152.0,106.0,60.0,False,4842,01,D,S
+1041_01,Europa,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,1041,01,F,S
+1377_01,Europa,False,TRAPPIST-1e,43.0,False,0.0,2801.0,537.0,42.0,144.0,True,1377,01,C,P
+4336_04,Europa,False,55 Cancri e,40.0,False,2320.0,0.0,4874.0,3131.0,498.0,True,4336,04,C,S
+4873_01,Europa,False,55 Cancri e,35.0,False,0.0,1135.0,0.0,0.0,3880.0,True,4873,01,C,S
+6086_01,Europa,False,55 Cancri e,32.0,False,0.0,4176.0,0.0,183.0,6.0,True,6086,01,A,S
+1959_02,Europa,False,TRAPPIST-1e,40.0,False,0.0,382.0,0.0,1.0,3822.0,False,1959,02,C,P
+1724_01,Europa,False,55 Cancri e,59.0,False,8.0,1563.0,0.0,73.0,31.0,True,1724,01,A,S
+1350_03,Earth,False,PSO J318.5-22,42.0,False,491.0,106.0,8.0,202.0,0.0,False,1350,03,G,S
+7721_01,Mars,False,TRAPPIST-1e,27.0,False,83.0,0.0,2621.0,5.0,0.0,True,7721,01,D,P
+6905_03,Earth,False,55 Cancri e,16.0,False,43.0,3.0,750.0,0.0,0.0,True,6905,03,F,S
+6774_02,Earth,True,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,False,6774,02,G,P
+5090_01,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,5090,01,G,P
+5723_01,Mars,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,False,5723,01,E,S
+3944_01,Mars,False,TRAPPIST-1e,28.0,False,629.0,0.0,659.0,607.0,0.0,False,3944,01,F,S
+7176_03,Europa,False,TRAPPIST-1e,25.0,False,0.0,3590.0,0.0,27.0,0.0,True,7176,03,C,P
+3937_01,Earth,False,TRAPPIST-1e,24.0,False,45.0,588.0,5.0,7.0,0.0,True,3937,01,F,S
+0036_01,Earth,False,55 Cancri e,15.0,False,0.0,492.0,48.0,20.0,401.0,False,0036,01,F,S
+1211_04,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,False,1211,04,G,S
+0641_01,Earth,False,TRAPPIST-1e,36.0,False,2.0,0.0,0.0,1958.0,19.0,False,0641,01,F,S
+9007_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,False,9007,01,G,P
+4044_03,Mars,True,TRAPPIST-1e,10.0,False,0.0,0.0,0.0,0.0,0.0,True,4044,03,F,S
+4696_01,Mars,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,4696,01,F,S
+6229_01,Mars,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,6229,01,F,P
+5103_01,Europa,True,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,True,5103,01,E,P
+0994_01,Earth,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,False,0994,01,G,S
+0785_01,Earth,False,TRAPPIST-1e,32.0,False,713.0,0.0,2.0,0.0,1.0,False,0785,01,F,P
+2693_01,Europa,False,TRAPPIST-1e,57.0,False,0.0,1514.0,0.0,72.0,1393.0,False,2693,01,A,P
+6094_03,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,6094,03,C,S
+6866_01,Europa,False,55 Cancri e,20.0,False,0.0,17958.0,99.0,14.0,57.0,True,6866,01,C,S
+1328_01,Earth,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,False,1328,01,G,P
+5756_01,Earth,False,TRAPPIST-1e,51.0,False,542.0,0.0,360.0,0.0,0.0,False,5756,01,F,P
+5458_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,980.0,7.0,0.0,False,5458,01,E,S
+3974_02,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,3974,02,G,S
+0845_01,Europa,False,55 Cancri e,57.0,False,2651.0,2956.0,0.0,266.0,1300.0,False,0845,01,B,S
+6569_01,Earth,True,55 Cancri e,58.0,False,0.0,0.0,0.0,0.0,0.0,True,6569,01,G,P
+7459_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,397.0,0.0,1249.0,845.0,False,7459,01,B,S
+1499_01,Earth,False,TRAPPIST-1e,21.0,False,5.0,0.0,0.0,2.0,1061.0,False,1499,01,F,S
+0631_01,Mars,True,TRAPPIST-1e,55.0,False,0.0,0.0,0.0,0.0,0.0,True,0631,01,F,S
+2547_02,Europa,False,55 Cancri e,41.0,False,0.0,12809.0,2.0,2835.0,1514.0,True,2547,02,A,P
+0835_01,Earth,False,55 Cancri e,14.0,False,77.0,0.0,9.0,424.0,166.0,False,0835,01,G,S
+6076_01,Earth,False,TRAPPIST-1e,18.0,False,14.0,2.0,144.0,610.0,0.0,True,6076,01,G,S
+4798_01,Mars,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,4798,01,F,P
+8119_03,Earth,False,55 Cancri e,20.0,False,97.0,279.0,0.0,301.0,39.0,False,8119,03,F,S
+1964_01,Europa,False,TRAPPIST-1e,63.0,False,0.0,869.0,1.0,375.0,3377.0,False,1964,01,C,S
+6526_01,Earth,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,6526,01,G,P
+5368_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,55.0,2288.0,1.0,False,5368,01,G,S
+0770_06,Earth,True,PSO J318.5-22,7.0,False,0.0,0.0,0.0,0.0,0.0,True,0770,06,G,S
+8640_01,Earth,False,TRAPPIST-1e,50.0,False,133.0,0.0,525.0,0.0,31.0,False,8640,01,F,S
+9261_01,Earth,True,PSO J318.5-22,22.0,False,0.0,0.0,0.0,0.0,0.0,False,9261,01,G,P
+4108_02,Europa,False,TRAPPIST-1e,47.0,False,27.0,2651.0,538.0,18.0,0.0,True,4108,02,B,S
+6163_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,32.0,33.0,429.0,1174.0,False,6163,01,E,S
+8663_01,Earth,False,TRAPPIST-1e,14.0,False,450.0,4791.0,896.0,0.0,0.0,True,8663,01,G,S
+6006_02,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,6006,02,D,P
+8339_02,Europa,False,TRAPPIST-1e,22.0,False,0.0,3716.0,0.0,1098.0,2065.0,False,8339,02,D,S
+8862_03,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,8862,03,C,S
+2267_01,Mars,False,TRAPPIST-1e,43.0,False,2318.0,0.0,647.0,81.0,0.0,True,2267,01,E,S
+3741_01,Europa,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,3741,01,B,P
+8961_02,Earth,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,False,8961,02,G,P
+8978_01,Mars,False,TRAPPIST-1e,53.0,False,24.0,0.0,1105.0,0.0,0.0,False,8978,01,F,P
+8168_04,Earth,False,TRAPPIST-1e,27.0,False,4.0,0.0,9.0,20.0,831.0,False,8168,04,F,S
+0475_01,Earth,False,TRAPPIST-1e,36.0,False,0.0,0.0,38.0,9.0,943.0,False,0475,01,E,P
+8681_01,Mars,False,TRAPPIST-1e,34.0,False,368.0,499.0,1729.0,0.0,2.0,False,8681,01,F,P
+1144_03,Earth,False,TRAPPIST-1e,55.0,False,412.0,97.0,3.0,0.0,0.0,False,1144,03,G,S
+1933_01,Earth,False,TRAPPIST-1e,45.0,False,10.0,0.0,0.0,0.0,0.0,True,1933,01,E,P
+7937_01,Europa,False,TRAPPIST-1e,36.0,False,0.0,9532.0,0.0,2326.0,461.0,False,7937,01,D,S
+1353_03,Mars,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,1353,03,F,S
+1844_02,Earth,True,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,1844,02,G,S
+0020_02,Earth,True,55 Cancri e,49.0,False,0.0,0.0,0.0,0.0,0.0,False,0020,02,E,S
+2920_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,179.0,569.0,0.0,0.0,True,2920,01,F,P
+0348_02,Mars,False,TRAPPIST-1e,36.0,False,520.0,0.0,1865.0,0.0,0.0,True,0348,02,F,S
+1688_03,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,1688,03,G,S
+4036_01,Earth,False,TRAPPIST-1e,22.0,False,7.0,61.0,110.0,708.0,0.0,False,4036,01,G,S
+6412_01,Earth,False,TRAPPIST-1e,30.0,False,59.0,0.0,0.0,0.0,1611.0,False,6412,01,E,P
+6253_02,Mars,False,55 Cancri e,24.0,False,737.0,293.0,301.0,0.0,0.0,False,6253,02,F,P
+8202_03,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,8202,03,C,S
+2675_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,1554.0,3813.0,0.0,1435.0,True,2675,01,C,S
+2084_02,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,2084,02,A,P
+1772_01,Mars,False,TRAPPIST-1e,30.0,False,1220.0,0.0,49.0,39.0,0.0,False,1772,01,F,P
+3980_01,Earth,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,3980,01,G,P
+0870_01,Earth,False,PSO J318.5-22,27.0,False,112.0,473.0,0.0,92.0,0.0,False,0870,01,G,P
+5909_02,Earth,True,TRAPPIST-1e,5.0,False,0.0,0.0,0.0,0.0,0.0,True,5909,02,G,S
+0298_01,Europa,True,55 Cancri e,57.0,False,0.0,0.0,0.0,0.0,0.0,True,0298,01,A,P
+5061_01,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,5061,01,C,S
+9034_03,Europa,False,55 Cancri e,27.0,False,0.0,984.0,0.0,13995.0,312.0,False,9034,03,D,P
+4595_01,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,4595,01,C,P
+8238_02,Earth,True,55 Cancri e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,8238,02,G,S
+6905_01,Earth,False,TRAPPIST-1e,39.0,False,130.0,741.0,0.0,0.0,0.0,False,6905,01,F,S
+7095_01,Earth,True,PSO J318.5-22,13.0,False,0.0,0.0,0.0,0.0,0.0,True,7095,01,G,P
+4289_01,Mars,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,4289,01,F,P
+5977_01,Europa,False,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,5977,01,B,S
+2056_01,Earth,True,TRAPPIST-1e,52.0,False,0.0,0.0,0.0,0.0,0.0,False,2056,01,G,P
+3520_02,Earth,True,PSO J318.5-22,13.0,False,0.0,0.0,0.0,0.0,0.0,True,3520,02,F,S
+8010_01,Europa,False,TRAPPIST-1e,59.0,False,0.0,2593.0,0.0,98.0,0.0,True,8010,01,C,S
+6405_03,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,6405,03,G,S
+6308_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,152.0,215.0,30.0,510.0,False,6308,01,G,P
+3216_03,Earth,False,TRAPPIST-1e,23.0,False,0.0,1573.0,0.0,36.0,0.0,True,3216,03,E,S
+1696_01,Europa,False,TRAPPIST-1e,43.0,False,0.0,760.0,17.0,15331.0,427.0,False,1696,01,B,P
+0815_01,Earth,False,TRAPPIST-1e,13.0,False,2.0,1.0,30.0,0.0,0.0,False,0815,01,E,S
+7232_01,Europa,False,TRAPPIST-1e,51.0,False,0.0,980.0,273.0,2775.0,419.0,False,7232,01,B,P
+5240_01,Earth,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,5240,01,G,S
+4256_02,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,False,4256,02,G,P
+3660_01,Earth,False,TRAPPIST-1e,27.0,False,42.0,0.0,671.0,71.0,0.0,False,3660,01,G,S
+4874_01,Mars,False,TRAPPIST-1e,32.0,False,654.0,0.0,655.0,0.0,0.0,True,4874,01,F,S
+4166_02,Europa,False,55 Cancri e,58.0,True,0.0,279.0,3627.0,122.0,30.0,True,4166,02,B,P
+2120_01,Mars,False,TRAPPIST-1e,49.0,False,0.0,0.0,1058.0,0.0,0.0,True,2120,01,D,S
+4172_02,Mars,False,TRAPPIST-1e,58.0,False,12.0,0.0,186.0,2436.0,4.0,False,4172,02,F,P
+0828_01,Earth,False,TRAPPIST-1e,42.0,False,786.0,0.0,22.0,59.0,0.0,False,0828,01,F,S
+7464_01,Earth,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,7464,01,G,P
+2768_02,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,2768,02,G,S
+5583_01,Europa,False,TRAPPIST-1e,52.0,False,5.0,3514.0,31.0,601.0,13.0,True,5583,01,D,S
+2154_01,Earth,False,TRAPPIST-1e,19.0,False,78.0,0.0,0.0,550.0,0.0,False,2154,01,G,P
+6443_05,Earth,False,TRAPPIST-1e,16.0,False,45.0,0.0,622.0,0.0,564.0,False,6443,05,F,S
+7442_01,Earth,False,TRAPPIST-1e,43.0,False,20.0,0.0,726.0,0.0,0.0,False,7442,01,E,S
+8316_01,Earth,False,55 Cancri e,21.0,False,532.0,4.0,37.0,1.0,0.0,False,8316,01,F,P
+4006_03,Earth,False,PSO J318.5-22,59.0,False,400.0,0.0,126.0,0.0,158.0,True,4006,03,F,S
+0599_03,Mars,False,TRAPPIST-1e,26.0,False,1252.0,0.0,46.0,124.0,6.0,False,0599,03,F,P
+9073_02,Europa,True,55 Cancri e,53.0,False,0.0,0.0,0.0,0.0,0.0,True,9073,02,B,S
+8483_01,Europa,True,TRAPPIST-1e,29.0,True,0.0,0.0,0.0,0.0,0.0,True,8483,01,D,S
+7787_02,Europa,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,7787,02,F,S
+8177_01,Earth,False,TRAPPIST-1e,31.0,False,116.0,0.0,298.0,2.0,227.0,False,8177,01,G,S
+3728_01,Earth,True,PSO J318.5-22,16.0,False,0.0,0.0,0.0,0.0,0.0,True,3728,01,G,S
+2164_01,Europa,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,2164,01,B,P
+8956_08,Earth,False,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,741.0,False,8956,08,F,P
+5756_07,Earth,False,TRAPPIST-1e,25.0,False,12.0,6.0,2817.0,342.0,0.0,False,5756,07,F,P
+7523_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,643.0,167.0,0.0,True,7523,01,G,S
+0263_01,Earth,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,0263,01,G,P
+5661_01,Earth,False,PSO J318.5-22,43.0,False,635.0,53.0,0.0,3.0,0.0,True,5661,01,E,P
+5900_03,Mars,True,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,5900,03,F,P
+5969_02,Earth,False,55 Cancri e,37.0,False,0.0,698.0,0.0,0.0,6.0,False,5969,02,F,S
+2961_01,Earth,False,TRAPPIST-1e,56.0,False,0.0,54.0,0.0,724.0,0.0,False,2961,01,F,P
+8089_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,1761.0,0.0,36.0,True,8089,01,F,P
+7326_01,Earth,False,TRAPPIST-1e,47.0,False,2916.0,0.0,14.0,63.0,0.0,False,7326,01,F,P
+2984_01,Europa,False,TRAPPIST-1e,37.0,False,0.0,210.0,0.0,4114.0,0.0,False,2984,01,D,S
+9158_01,Europa,True,55 Cancri e,30.0,True,0.0,0.0,0.0,0.0,0.0,True,9158,01,B,P
+1281_01,Earth,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,False,1281,01,G,S
+3295_01,Earth,False,55 Cancri e,20.0,False,2598.0,927.0,0.0,866.0,2.0,False,3295,01,G,P
+5304_01,Mars,False,TRAPPIST-1e,18.0,False,1744.0,0.0,8.0,8.0,0.0,False,5304,01,F,S
+3875_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,3.0,785.0,0.0,False,3875,01,E,P
+1672_01,Earth,False,TRAPPIST-1e,29.0,False,7.0,0.0,0.0,797.0,0.0,False,1672,01,F,S
+9168_01,Europa,False,55 Cancri e,36.0,False,23.0,14773.0,0.0,1159.0,7819.0,False,9168,01,C,S
+6191_01,Europa,True,TRAPPIST-1e,51.0,False,0.0,0.0,0.0,0.0,0.0,True,6191,01,A,P
+5208_01,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,5208,01,C,P
+5375_01,Europa,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,5375,01,C,S
+8861_01,Europa,False,TRAPPIST-1e,32.0,False,0.0,2583.0,3.0,500.0,129.0,True,8861,01,C,P
+6334_04,Earth,True,PSO J318.5-22,0.0,False,0.0,0.0,0.0,0.0,0.0,True,6334,04,G,S
+4066_01,Europa,False,55 Cancri e,18.0,False,0.0,30.0,0.0,67.0,2790.0,False,4066,01,B,S
+2306_03,Europa,False,TRAPPIST-1e,22.0,False,0.0,297.0,3.0,676.0,2924.0,False,2306,03,C,P
+8638_01,Earth,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,False,8638,01,G,P
+1148_02,Europa,False,55 Cancri e,27.0,False,0.0,122.0,2138.0,7368.0,1213.0,False,1148,02,C,P
+1424_05,Europa,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,1424,05,B,P
+4529_01,Earth,False,55 Cancri e,43.0,False,26.0,132.0,3.0,117.0,555.0,False,4529,01,G,S
+3768_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,0.0,717.0,0.0,0.0,True,3768,01,F,S
+6224_02,Earth,False,55 Cancri e,8.0,False,0.0,0.0,0.0,0.0,0.0,True,6224,02,G,S
+6273_02,Mars,False,TRAPPIST-1e,32.0,False,2031.0,0.0,28.0,519.0,0.0,False,6273,02,D,P
+4005_07,Earth,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,4005,07,G,P
+0714_02,Earth,False,TRAPPIST-1e,1.0,False,0.0,0.0,0.0,0.0,0.0,False,0714,02,G,P
+0984_01,Earth,False,TRAPPIST-1e,45.0,False,0.0,1.0,13.0,0.0,873.0,False,0984,01,G,S
+4295_02,Mars,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,4295,02,F,S
+4848_01,Earth,False,TRAPPIST-1e,30.0,False,148.0,0.0,0.0,619.0,34.0,True,4848,01,F,P
+1075_01,Europa,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,1075,01,B,S
+6971_05,Europa,False,55 Cancri e,28.0,False,0.0,4173.0,0.0,33.0,420.0,True,6971,05,C,P
+8492_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,62.0,3.0,667.0,0.0,True,8492,01,F,P
+6331_01,Europa,True,55 Cancri e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,6331,01,C,S
+8637_02,Mars,False,TRAPPIST-1e,25.0,False,987.0,0.0,6221.0,141.0,0.0,True,8637,02,F,P
+0244_02,Mars,True,55 Cancri e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,0244,02,F,S
+7583_01,Mars,False,TRAPPIST-1e,36.0,False,32.0,355.0,1826.0,9.0,0.0,True,7583,01,F,P
+8452_03,Europa,True,55 Cancri e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,8452,03,C,P
+6448_01,Earth,False,TRAPPIST-1e,40.0,False,0.0,0.0,433.0,343.0,0.0,False,6448,01,F,S
+4774_04,Mars,True,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,4774,04,F,P
+5254_03,Europa,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,5254,03,F,S
+5006_03,Europa,False,TRAPPIST-1e,20.0,False,0.0,219.0,0.0,5.0,3283.0,False,5006,03,B,P
+0017_01,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,0017,01,G,P
+6230_01,Mars,False,TRAPPIST-1e,33.0,False,559.0,0.0,145.0,594.0,0.0,False,6230,01,E,S
+2635_01,Mars,False,TRAPPIST-1e,18.0,False,1867.0,0.0,29.0,72.0,0.0,True,2635,01,D,P
+2318_01,Earth,False,TRAPPIST-1e,18.0,False,128.0,37.0,626.0,0.0,5.0,False,2318,01,F,P
+3870_01,Europa,True,55 Cancri e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,3870,01,B,S
+6110_01,Earth,False,55 Cancri e,57.0,False,0.0,0.0,0.0,0.0,642.0,True,6110,01,E,P
+1669_02,Mars,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,1669,02,F,S
+2186_01,Earth,True,TRAPPIST-1e,20.0,False,0.0,0.0,0.0,0.0,0.0,False,2186,01,G,S
+3273_01,Earth,True,PSO J318.5-22,19.0,False,0.0,0.0,0.0,0.0,0.0,False,3273,01,G,S
+1602_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,2681.0,55.0,False,1602,01,F,S
+7429_01,Mars,False,TRAPPIST-1e,38.0,False,1126.0,0.0,23.0,34.0,0.0,False,7429,01,F,S
+5863_01,Earth,False,55 Cancri e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,5863,01,G,P
+3710_01,Earth,False,55 Cancri e,35.0,False,432.0,0.0,377.0,0.0,0.0,False,3710,01,G,P
+3961_01,Mars,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,3961,01,F,S
+6899_01,Europa,False,TRAPPIST-1e,59.0,False,0.0,0.0,0.0,0.0,0.0,True,6899,01,A,P
+6606_01,Earth,False,PSO J318.5-22,25.0,False,166.0,0.0,520.0,0.0,0.0,False,6606,01,F,S
+8892_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,16.0,496.0,318.0,0.0,False,8892,01,F,P
+7513_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,779.0,0.0,2.0,6.0,False,7513,01,E,P
+8642_01,Earth,False,PSO J318.5-22,20.0,False,0.0,4.0,0.0,0.0,625.0,False,8642,01,F,P
+6971_06,Europa,False,55 Cancri e,28.0,False,0.0,160.0,0.0,1538.0,1426.0,False,6971,06,C,P
+1688_01,Earth,False,TRAPPIST-1e,27.0,False,233.0,554.0,0.0,0.0,0.0,False,1688,01,E,S
+4912_02,Mars,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,4912,02,F,P
+1886_01,Earth,False,TRAPPIST-1e,26.0,False,0.0,3.0,176.0,611.0,0.0,False,1886,01,E,S
+7428_01,Europa,False,TRAPPIST-1e,28.0,False,0.0,132.0,4.0,1915.0,0.0,False,7428,01,A,P
+2268_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,2268,01,G,P
+2901_02,Earth,False,PSO J318.5-22,24.0,False,0.0,2.0,25.0,0.0,707.0,True,2901,02,F,P
+4058_01,Earth,False,TRAPPIST-1e,36.0,False,437.0,442.0,0.0,2.0,1.0,False,4058,01,G,S
+1709_06,Mars,False,TRAPPIST-1e,15.0,False,1554.0,0.0,646.0,20.0,1241.0,False,1709,06,D,S
+4089_01,Europa,False,TRAPPIST-1e,36.0,False,0.0,2177.0,0.0,1097.0,144.0,True,4089,01,A,S
+3426_01,Earth,False,TRAPPIST-1e,33.0,False,22.0,37.0,415.0,0.0,333.0,False,3426,01,G,S
+3898_01,Earth,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,3898,01,G,S
+5684_02,Europa,True,55 Cancri e,48.0,False,0.0,0.0,0.0,0.0,0.0,True,5684,02,B,S
+2087_01,Earth,False,TRAPPIST-1e,54.0,False,0.0,0.0,872.0,0.0,1.0,True,2087,01,F,S
+8077_01,Earth,False,TRAPPIST-1e,20.0,False,721.0,122.0,0.0,0.0,0.0,False,8077,01,G,P
+0507_01,Earth,False,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,0507,01,G,S
+8147_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,142.0,0.0,3528.0,92.0,False,8147,01,G,P
+7161_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,3624.0,0.0,1537.0,498.0,False,7161,01,E,S
+7058_01,Mars,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,7058,01,F,S
+6020_05,Earth,False,55 Cancri e,34.0,False,0.0,968.0,273.0,0.0,283.0,False,6020,05,F,P
+8060_02,Mars,True,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,8060,02,F,S
+8141_01,Earth,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,8141,01,G,S
+1423_02,Europa,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,1423,02,B,S
+8816_04,Europa,True,55 Cancri e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,8816,04,B,S
+6367_01,Mars,False,TRAPPIST-1e,30.0,True,1960.0,0.0,638.0,0.0,0.0,False,6367,01,F,S
+2581_01,Earth,False,TRAPPIST-1e,20.0,False,496.0,20.0,16.0,0.0,254.0,False,2581,01,E,P
+4084_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,1549.0,0.0,0.0,766.0,True,4084,01,D,S
+8796_03,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,8796,03,G,S
+0028_01,Mars,False,TRAPPIST-1e,43.0,False,1125.0,0.0,136.0,48.0,0.0,False,0028,01,F,P
+0765_02,Mars,False,TRAPPIST-1e,23.0,False,755.0,0.0,121.0,0.0,0.0,False,0765,02,F,S
+2086_02,Europa,False,TRAPPIST-1e,19.0,False,0.0,1342.0,0.0,152.0,556.0,True,2086,02,A,S
+6039_01,Earth,False,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,6039,01,G,S
+2310_01,Europa,True,55 Cancri e,60.0,False,0.0,0.0,0.0,0.0,0.0,True,2310,01,D,P
+6680_01,Earth,False,TRAPPIST-1e,36.0,False,0.0,361.0,512.0,34.0,0.0,True,6680,01,G,P
+7828_01,Earth,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,False,7828,01,G,S
+6250_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,0.0,887.0,0.0,0.0,True,6250,01,G,S
+1460_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,905.0,387.0,0.0,0.0,True,1460,01,F,P
+5781_01,Earth,False,55 Cancri e,21.0,False,0.0,0.0,0.0,1.0,594.0,False,5781,01,F,P
+5610_01,Europa,True,TRAPPIST-1e,61.0,False,0.0,0.0,0.0,0.0,0.0,True,5610,01,B,S
+3566_01,Earth,False,55 Cancri e,19.0,False,0.0,336.0,508.0,1.0,0.0,True,3566,01,G,S
+1402_02,Earth,True,55 Cancri e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,1402,02,G,S
+9203_01,Mars,True,55 Cancri e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,9203,01,F,S
+6713_01,Earth,False,55 Cancri e,24.0,False,700.0,0.0,0.0,0.0,0.0,False,6713,01,F,P
+8559_01,Mars,False,TRAPPIST-1e,27.0,True,3.0,952.0,208.0,951.0,0.0,False,8559,01,E,P
+5014_01,Earth,False,TRAPPIST-1e,26.0,False,1331.0,0.0,973.0,484.0,0.0,False,5014,01,D,P
+8186_04,Earth,True,PSO J318.5-22,23.0,False,0.0,0.0,0.0,0.0,0.0,False,8186,04,G,S
+0602_03,Mars,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,0602,03,F,P
+1593_01,Earth,False,TRAPPIST-1e,23.0,False,5.0,51.0,0.0,732.0,0.0,False,1593,01,E,S
+3680_01,Europa,False,55 Cancri e,35.0,False,0.0,388.0,0.0,1792.0,2891.0,False,3680,01,C,P
+5384_01,Europa,False,TRAPPIST-1e,34.0,True,0.0,5210.0,0.0,1332.0,2.0,True,5384,01,A,S
+6022_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,14.0,631.0,False,6022,01,F,P
+1100_04,Mars,False,TRAPPIST-1e,29.0,False,528.0,271.0,99.0,0.0,130.0,False,1100,04,E,P
+0572_01,Earth,False,TRAPPIST-1e,19.0,False,1911.0,0.0,21.0,854.0,0.0,False,0572,01,F,S
+3110_01,Earth,False,TRAPPIST-1e,24.0,False,520.0,0.0,0.0,195.0,0.0,True,3110,01,G,P
+0863_01,Earth,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,False,0863,01,G,S
+2995_01,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,2995,01,B,P
+7990_01,Earth,True,55 Cancri e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,7990,01,G,P
+5512_02,Europa,False,55 Cancri e,27.0,False,0.0,8162.0,1044.0,699.0,46.0,True,5512,02,B,S
+0376_01,Earth,False,TRAPPIST-1e,22.0,False,116.0,0.0,786.0,6.0,0.0,True,0376,01,G,S
+7785_01,Earth,False,TRAPPIST-1e,13.0,False,406.0,0.0,52.0,0.0,387.0,False,7785,01,G,S
+6016_02,Earth,False,TRAPPIST-1e,20.0,False,3.0,0.0,0.0,806.0,0.0,False,6016,02,G,P
+2315_01,Europa,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,2315,01,B,P
+7845_01,Europa,True,55 Cancri e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,7845,01,B,S
+3216_01,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,3216,01,G,S
+0173_01,Earth,False,TRAPPIST-1e,58.0,False,0.0,985.0,0.0,5.0,0.0,True,0173,01,E,S
+5717_01,Earth,False,TRAPPIST-1e,59.0,False,0.0,664.0,0.0,144.0,141.0,True,5717,01,G,P
+5320_01,Europa,True,55 Cancri e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,5320,01,E,P
+0824_01,Mars,False,TRAPPIST-1e,51.0,False,815.0,0.0,343.0,55.0,0.0,False,0824,01,F,S
+6019_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,839.0,0.0,36.0,5.0,True,6019,01,F,S
+5867_01,Earth,False,TRAPPIST-1e,45.0,False,0.0,0.0,0.0,1501.0,24.0,False,5867,01,F,P
+5415_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,747.0,8.0,0.0,314.0,False,5415,01,F,P
+1032_01,Earth,True,PSO J318.5-22,25.0,False,0.0,0.0,0.0,0.0,0.0,False,1032,01,G,P
+5438_01,Earth,True,PSO J318.5-22,52.0,False,0.0,0.0,0.0,0.0,0.0,False,5438,01,G,P
+8944_03,Earth,False,TRAPPIST-1e,18.0,False,327.0,170.0,0.0,0.0,130.0,False,8944,03,G,S
+6480_01,Earth,False,TRAPPIST-1e,27.0,False,352.0,14.0,1.0,407.0,15.0,False,6480,01,E,S
+1572_01,Earth,False,TRAPPIST-1e,26.0,False,758.0,17.0,11.0,0.0,0.0,False,1572,01,G,P
+0067_02,Earth,False,TRAPPIST-1e,18.0,False,1.0,258.0,446.0,0.0,0.0,True,0067,02,G,S
+2470_01,Earth,False,TRAPPIST-1e,23.0,False,139.0,0.0,0.0,567.0,0.0,False,2470,01,G,S
+5994_01,Earth,False,55 Cancri e,23.0,False,94.0,132.0,0.0,967.0,5.0,False,5994,01,F,P
+8596_02,Europa,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8596,02,C,P
+7684_01,Europa,False,TRAPPIST-1e,24.0,False,812.0,5450.0,0.0,1.0,262.0,True,7684,01,C,S
+1066_01,Mars,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,1066,01,F,P
+6800_01,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,6800,01,G,P
+7504_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,2.0,0.0,690.0,86.0,False,7504,01,F,P
+9208_02,Earth,False,TRAPPIST-1e,40.0,False,757.0,40.0,4.0,2.0,0.0,False,9208,02,F,S
+4887_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,254.0,868.0,405.0,0.0,True,4887,01,F,P
+6223_01,Mars,False,TRAPPIST-1e,23.0,False,1696.0,46.0,82.0,235.0,17.0,False,6223,01,E,P
+4318_01,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,4318,01,F,S
+2102_01,Europa,False,TRAPPIST-1e,30.0,False,63.0,9314.0,249.0,2624.0,4538.0,False,2102,01,C,S
+2444_01,Earth,False,55 Cancri e,43.0,False,6.0,236.0,3.0,448.0,54.0,False,2444,01,F,P
+1501_01,Earth,False,TRAPPIST-1e,63.0,False,0.0,216.0,0.0,594.0,0.0,False,1501,01,G,P
+8318_01,Mars,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,8318,01,F,P
+6917_01,Mars,False,TRAPPIST-1e,56.0,True,995.0,0.0,177.0,0.0,739.0,False,6917,01,F,P
+1238_02,Europa,True,TRAPPIST-1e,61.0,False,0.0,0.0,0.0,0.0,0.0,True,1238,02,B,S
+4306_01,Mars,False,55 Cancri e,22.0,False,1371.0,0.0,235.0,0.0,0.0,True,4306,01,F,S
+0984_07,Earth,True,PSO J318.5-22,27.0,False,0.0,0.0,0.0,0.0,0.0,False,0984,07,G,S
+1424_04,Europa,False,55 Cancri e,28.0,False,0.0,4380.0,0.0,692.0,0.0,True,1424,04,B,P
+0203_01,Europa,True,TRAPPIST-1e,51.0,False,0.0,0.0,0.0,0.0,0.0,True,0203,01,C,S
+3560_01,Mars,False,PSO J318.5-22,37.0,False,3.0,0.0,800.0,76.0,0.0,True,3560,01,D,P
+3377_01,Mars,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,3377,01,F,S
+8078_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,134.0,1931.0,0.0,False,8078,01,F,P
+3147_01,Earth,False,TRAPPIST-1e,21.0,False,17.0,427.0,31.0,257.0,0.0,True,3147,01,F,S
+0806_01,Earth,False,TRAPPIST-1e,31.0,False,183.0,0.0,32.0,0.0,1171.0,False,0806,01,F,S
+0571_07,Europa,True,TRAPPIST-1e,55.0,False,0.0,0.0,0.0,0.0,0.0,True,0571,07,C,P
+3189_02,Mars,False,TRAPPIST-1e,25.0,False,1299.0,0.0,0.0,0.0,0.0,False,3189,02,D,P
+7486_01,Earth,False,55 Cancri e,14.0,False,0.0,184.0,16.0,1234.0,0.0,False,7486,01,G,P
+9028_01,Earth,False,TRAPPIST-1e,22.0,False,1.0,676.0,13.0,217.0,1.0,False,9028,01,G,P
+5684_01,Europa,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,5684,01,B,S
+7028_02,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,7028,02,G,S
+0697_01,Earth,False,55 Cancri e,24.0,False,21.0,0.0,689.0,12.0,0.0,True,0697,01,F,P
+2451_01,Earth,True,PSO J318.5-22,16.0,False,0.0,0.0,0.0,0.0,0.0,False,2451,01,G,S
+1264_01,Earth,False,TRAPPIST-1e,51.0,False,0.0,1.0,0.0,51.0,945.0,False,1264,01,E,P
+5945_03,Earth,False,PSO J318.5-22,47.0,False,163.0,2.0,11.0,593.0,0.0,True,5945,03,G,S
+4147_01,Europa,False,TRAPPIST-1e,54.0,False,0.0,0.0,0.0,3200.0,0.0,True,4147,01,C,S
+0384_02,Earth,False,TRAPPIST-1e,14.0,False,3.0,0.0,881.0,25.0,0.0,True,0384,02,G,S
+5900_01,Mars,True,TRAPPIST-1e,62.0,False,0.0,0.0,0.0,0.0,0.0,True,5900,01,F,P
+2148_01,Earth,False,TRAPPIST-1e,13.0,False,579.0,226.0,61.0,1.0,7.0,False,2148,01,F,S
+0392_01,Earth,False,TRAPPIST-1e,48.0,False,0.0,111.0,0.0,1508.0,0.0,False,0392,01,E,P
+7367_02,Mars,False,TRAPPIST-1e,55.0,False,1236.0,0.0,52.0,0.0,0.0,False,7367,02,F,P
+8764_01,Mars,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8764,01,F,S
+5477_01,Earth,False,TRAPPIST-1e,17.0,False,0.0,150.0,166.0,570.0,0.0,True,5477,01,G,S
+5674_01,Europa,False,TRAPPIST-1e,22.0,False,0.0,11594.0,0.0,10247.0,1.0,False,5674,01,B,S
+5372_01,Mars,False,TRAPPIST-1e,38.0,False,0.0,0.0,363.0,7.0,3.0,False,5372,01,E,S
+2858_01,Europa,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,2858,01,C,S
+0961_01,Earth,False,55 Cancri e,14.0,False,0.0,885.0,8.0,0.0,0.0,True,0961,01,G,P
+7738_01,Mars,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,7738,01,F,S
+4575_01,Earth,False,TRAPPIST-1e,21.0,False,3.0,65.0,253.0,475.0,0.0,False,4575,01,F,P
+6082_01,Earth,False,TRAPPIST-1e,8.0,False,0.0,0.0,0.0,0.0,0.0,False,6082,01,G,P
+1308_01,Europa,True,55 Cancri e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,1308,01,E,S
+7538_01,Europa,False,TRAPPIST-1e,48.0,True,313.0,2864.0,0.0,0.0,12424.0,False,7538,01,A,P
+3083_01,Europa,False,55 Cancri e,23.0,False,0.0,587.0,0.0,1497.0,1014.0,False,3083,01,D,S
+6380_02,Earth,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,6380,02,G,P
+8129_03,Earth,False,TRAPPIST-1e,24.0,False,381.0,925.0,342.0,0.0,642.0,False,8129,03,F,P
+1187_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,575.0,180.0,4.0,44.0,False,1187,01,F,S
+0243_01,Earth,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,False,0243,01,G,S
+6232_01,Europa,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,6232,01,B,S
+4758_01,Earth,False,TRAPPIST-1e,44.0,False,248.0,0.0,0.0,0.0,623.0,False,4758,01,F,P
+2055_05,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,2055,05,G,P
+8638_03,Earth,False,55 Cancri e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,8638,03,G,P
+0848_01,Mars,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,0848,01,F,P
+4445_01,Earth,False,TRAPPIST-1e,28.0,False,8.0,0.0,77.0,560.0,0.0,False,4445,01,F,P
+2591_02,Earth,False,TRAPPIST-1e,23.0,False,0.0,121.0,0.0,568.0,128.0,False,2591,02,G,S
+7902_03,Earth,True,TRAPPIST-1e,49.0,False,0.0,0.0,0.0,0.0,0.0,False,7902,03,G,P
+3327_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,772.0,False,3327,01,G,S
+4668_02,Europa,True,55 Cancri e,27.0,True,0.0,0.0,0.0,0.0,0.0,True,4668,02,C,S
+3047_02,Mars,False,TRAPPIST-1e,16.0,False,995.0,0.0,6.0,48.0,0.0,False,3047,02,E,P
+5556_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,1.0,667.0,897.0,43.0,False,5556,01,E,S
+3324_02,Mars,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,3324,02,F,S
+5733_01,Earth,False,55 Cancri e,34.0,False,0.0,1745.0,6.0,5.0,37.0,True,5733,01,G,P
+5390_03,Earth,False,TRAPPIST-1e,48.0,False,83.0,110.0,0.0,690.0,8.0,True,5390,03,F,S
+7091_01,Earth,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,7091,01,G,P
+6843_01,Europa,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,6843,01,B,S
+5446_01,Earth,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,5446,01,G,P
+8656_01,Europa,False,TRAPPIST-1e,29.0,False,0.0,4455.0,0.0,1663.0,4435.0,False,8656,01,A,S
+8813_01,Earth,False,PSO J318.5-22,41.0,False,413.0,0.0,0.0,7.0,347.0,False,8813,01,G,S
+3610_01,Earth,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,3610,01,G,S
+8363_01,Europa,False,55 Cancri e,25.0,False,0.0,1673.0,0.0,642.0,612.0,False,8363,01,A,S
+8668_03,Mars,False,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,False,8668,03,E,P
+6940_01,Mars,False,TRAPPIST-1e,39.0,False,9.0,0.0,687.0,0.0,0.0,True,6940,01,F,S
+6234_01,Mars,False,PSO J318.5-22,40.0,True,301.0,0.0,1310.0,4.0,0.0,True,6234,01,F,P
+1710_01,Earth,True,PSO J318.5-22,20.0,False,0.0,0.0,0.0,0.0,0.0,True,1710,01,G,P
+2858_02,Europa,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,2858,02,C,S
+6749_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,13.0,813.0,0.0,0.0,True,6749,01,G,P
+5887_02,Earth,False,TRAPPIST-1e,51.0,False,201.0,574.0,40.0,0.0,11.0,False,5887,02,F,P
+6365_01,Europa,False,55 Cancri e,33.0,False,0.0,38.0,0.0,1.0,3167.0,False,6365,01,A,P
+0820_01,Earth,False,55 Cancri e,15.0,False,0.0,59.0,714.0,0.0,3.0,True,0820,01,F,S
+0239_01,Mars,False,TRAPPIST-1e,37.0,False,637.0,0.0,0.0,92.0,319.0,False,0239,01,F,S
+0789_01,Europa,False,TRAPPIST-1e,31.0,True,0.0,166.0,4.0,2177.0,342.0,False,0789,01,A,S
+6864_02,Europa,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,6864,02,A,P
+5213_01,Earth,False,TRAPPIST-1e,25.0,False,10.0,0.0,908.0,5.0,0.0,True,5213,01,F,P
+4261_01,Mars,False,55 Cancri e,56.0,False,412.0,492.0,9.0,117.0,33.0,True,4261,01,D,S
+1569_01,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,1569,01,F,P
+0198_01,Earth,False,PSO J318.5-22,52.0,False,0.0,0.0,0.0,0.0,0.0,True,0198,01,G,P
+5138_01,Europa,False,55 Cancri e,40.0,False,0.0,3815.0,0.0,322.0,0.0,True,5138,01,A,P
+5488_01,Europa,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,5488,01,B,P
+1511_03,Europa,False,TRAPPIST-1e,36.0,False,0.0,2345.0,0.0,1966.0,27.0,False,1511,03,B,S
+6694_01,Earth,True,TRAPPIST-1e,66.0,False,0.0,0.0,0.0,0.0,0.0,True,6694,01,G,P
+0357_01,Earth,False,TRAPPIST-1e,41.0,False,0.0,1198.0,0.0,124.0,572.0,False,0357,01,F,S
+1897_01,Europa,False,55 Cancri e,39.0,False,0.0,10153.0,1.0,78.0,5063.0,True,1897,01,C,S
+6863_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,10.0,909.0,0.0,17.0,False,6863,01,F,S
+8894_01,Mars,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,8894,01,F,S
+1395_01,Earth,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,1395,01,G,S
+8495_01,Europa,False,55 Cancri e,37.0,False,18.0,4754.0,1.0,1254.0,2.0,True,8495,01,C,P
+4409_01,Europa,False,TRAPPIST-1e,50.0,False,0.0,817.0,388.0,78.0,693.0,True,4409,01,C,S
+6111_04,Europa,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,6111,04,A,P
+1414_01,Earth,False,TRAPPIST-1e,65.0,False,259.0,0.0,0.0,0.0,1916.0,False,1414,01,F,P
+7074_02,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,3.0,797.0,5.0,False,7074,02,F,S
+6462_02,Mars,False,TRAPPIST-1e,21.0,False,899.0,1.0,1686.0,13.0,0.0,True,6462,02,F,S
+7425_02,Earth,False,TRAPPIST-1e,19.0,False,879.0,0.0,0.0,10.0,0.0,False,7425,02,G,P
+8276_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,8276,01,C,P
+5359_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,45.0,225.0,14.0,519.0,False,5359,01,F,P
+1299_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,0.0,675.0,5.0,0.0,True,1299,01,F,S
+1727_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,1727,01,F,P
+3124_03,Mars,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,3124,03,F,P
+9161_02,Earth,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,9161,02,G,P
+2463_01,Earth,False,TRAPPIST-1e,48.0,False,58.0,0.0,12.0,0.0,0.0,False,2463,01,E,S
+8395_01,Europa,False,TRAPPIST-1e,32.0,False,0.0,13.0,0.0,2148.0,319.0,False,8395,01,D,P
+8380_01,Earth,True,PSO J318.5-22,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8380,01,G,P
+0165_01,Mars,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,0165,01,F,P
+8452_02,Europa,True,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,8452,02,C,P
+7456_01,Earth,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,7456,01,G,S
+1774_01,Mars,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,1774,01,E,S
+5307_01,Europa,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,5307,01,B,S
+2308_02,Europa,False,55 Cancri e,49.0,False,9.0,2426.0,95.0,1249.0,168.0,False,2308,02,D,S
+2558_01,Mars,False,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,2558,01,F,P
+7168_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,11.0,793.0,0.0,84.0,True,7168,01,G,S
+4665_01,Earth,True,PSO J318.5-22,21.0,False,0.0,0.0,0.0,0.0,0.0,False,4665,01,G,P
+1863_01,Earth,False,55 Cancri e,58.0,False,14.0,0.0,1081.0,0.0,0.0,True,1863,01,F,P
+4498_06,Earth,False,TRAPPIST-1e,15.0,False,0.0,893.0,0.0,0.0,0.0,True,4498,06,G,S
+0714_05,Earth,True,PSO J318.5-22,25.0,False,0.0,0.0,0.0,0.0,0.0,False,0714,05,G,P
+2071_01,Europa,False,55 Cancri e,45.0,False,0.0,3559.0,0.0,3615.0,163.0,False,2071,01,C,S
+2136_01,Earth,False,TRAPPIST-1e,61.0,False,2.0,0.0,17.0,868.0,28.0,False,2136,01,G,S
+3406_01,Europa,False,TRAPPIST-1e,49.0,False,0.0,104.0,809.0,3668.0,7.0,False,3406,01,C,P
+7395_02,Europa,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,7395,02,B,S
+5561_03,Europa,False,TRAPPIST-1e,42.0,False,0.0,890.0,2929.0,352.0,4898.0,False,5561,03,A,P
+3798_01,Europa,True,TRAPPIST-1e,67.0,False,0.0,0.0,0.0,0.0,0.0,True,3798,01,E,S
+3131_03,Earth,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,3131,03,G,S
+8475_02,Europa,False,55 Cancri e,21.0,False,2.0,4887.0,64.0,4952.0,1734.0,False,8475,02,B,S
+3235_01,Earth,False,TRAPPIST-1e,27.0,False,158.0,0.0,1271.0,0.0,71.0,False,3235,01,F,S
+7676_01,Mars,False,TRAPPIST-1e,37.0,True,2771.0,0.0,6.0,1.0,10.0,False,7676,01,D,S
+1581_02,Mars,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,1581,02,F,P
+6363_03,Earth,True,TRAPPIST-1e,9.0,False,0.0,0.0,0.0,0.0,0.0,False,6363,03,G,P
+0358_02,Earth,True,PSO J318.5-22,32.0,False,0.0,0.0,0.0,0.0,0.0,True,0358,02,G,S
+8429_01,Earth,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,8429,01,G,S
+4624_01,Mars,False,TRAPPIST-1e,58.0,False,1246.0,0.0,66.0,36.0,0.0,False,4624,01,F,S
+1771_01,Earth,False,TRAPPIST-1e,35.0,False,0.0,338.0,436.0,0.0,0.0,True,1771,01,G,P
+1210_02,Earth,False,TRAPPIST-1e,23.0,False,393.0,510.0,0.0,0.0,5.0,False,1210,02,G,P
+6036_01,Europa,False,TRAPPIST-1e,44.0,False,0.0,1289.0,1224.0,514.0,1674.0,True,6036,01,C,S
+6169_01,Earth,False,TRAPPIST-1e,18.0,False,382.0,10.0,291.0,90.0,9.0,True,6169,01,G,S
+7891_01,Earth,True,55 Cancri e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,7891,01,G,S
+2721_01,Earth,False,PSO J318.5-22,25.0,False,21.0,746.0,55.0,0.0,4.0,False,2721,01,F,P
+0568_01,Europa,False,TRAPPIST-1e,33.0,False,1908.0,33.0,0.0,1.0,4.0,False,0568,01,D,S
+4904_01,Earth,False,TRAPPIST-1e,44.0,False,2.0,0.0,0.0,788.0,0.0,False,4904,01,E,S
+3862_06,Mars,False,TRAPPIST-1e,13.0,False,1008.0,667.0,8.0,0.0,0.0,False,3862,06,F,S
+6996_01,Earth,False,55 Cancri e,34.0,False,0.0,442.0,175.0,79.0,3.0,False,6996,01,F,P
+8542_01,Mars,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,8542,01,E,P
+5652_01,Earth,False,TRAPPIST-1e,24.0,False,215.0,0.0,0.0,0.0,350.0,False,5652,01,F,P
+9129_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,1.0,0.0,808.0,0.0,False,9129,01,G,P
+3690_01,Earth,False,TRAPPIST-1e,35.0,False,0.0,30.0,357.0,435.0,0.0,True,3690,01,F,P
+4524_01,Earth,False,PSO J318.5-22,27.0,False,0.0,116.0,2048.0,2.0,0.0,True,4524,01,F,P
+8843_01,Europa,False,TRAPPIST-1e,31.0,False,0.0,927.0,0.0,2760.0,1.0,False,8843,01,C,S
+8203_01,Europa,False,55 Cancri e,23.0,False,0.0,395.0,0.0,6.0,0.0,False,8203,01,C,S
+7189_01,Europa,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,7189,01,C,P
+3537_01,Earth,False,55 Cancri e,29.0,False,0.0,10.0,0.0,0.0,715.0,False,3537,01,F,P
+0112_01,Europa,False,55 Cancri e,48.0,True,0.0,2537.0,87.0,17.0,13.0,True,0112,01,B,S
+1854_01,Europa,False,55 Cancri e,53.0,False,0.0,13527.0,0.0,0.0,771.0,True,1854,01,A,S
+6502_01,Earth,False,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,6502,01,G,S
+8704_01,Mars,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,8704,01,F,S
+6452_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,854.0,11.0,0.0,0.0,True,6452,01,F,P
+3645_04,Mars,True,TRAPPIST-1e,43.0,False,0.0,0.0,0.0,0.0,0.0,True,3645,04,D,P
+6921_03,Europa,False,TRAPPIST-1e,23.0,False,69.0,6101.0,0.0,0.0,214.0,True,6921,03,C,S
+3751_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,274.0,594.0,35.0,658.0,True,3751,01,F,S
+4625_07,Europa,True,55 Cancri e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,4625,07,B,S
+8616_01,Mars,False,TRAPPIST-1e,43.0,False,27.0,0.0,797.0,830.0,161.0,False,8616,01,F,P
+6670_01,Earth,False,TRAPPIST-1e,37.0,False,864.0,35.0,0.0,0.0,0.0,False,6670,01,F,S
+2790_01,Europa,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,2790,01,B,P
+2607_04,Europa,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,2607,04,B,S
+1749_01,Earth,True,PSO J318.5-22,59.0,False,0.0,0.0,0.0,0.0,0.0,False,1749,01,G,P
+2648_01,Earth,False,TRAPPIST-1e,23.0,False,490.0,313.0,0.0,6.0,0.0,False,2648,01,G,S
+0547_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,15.0,831.0,16.0,3.0,False,0547,01,F,S
+8254_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,8254,01,F,P
+9164_01,Mars,False,TRAPPIST-1e,20.0,False,574.0,1.0,792.0,11.0,0.0,False,9164,01,E,S
+8506_01,Earth,False,TRAPPIST-1e,18.0,False,490.0,0.0,54.0,195.0,0.0,False,8506,01,F,P
+5111_01,Europa,False,TRAPPIST-1e,25.0,False,0.0,3.0,0.0,763.0,3541.0,False,5111,01,B,P
+7501_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,484.0,320.0,False,7501,01,F,S
+2300_02,Europa,False,55 Cancri e,34.0,False,0.0,22.0,0.0,3028.0,3768.0,False,2300,02,C,P
+8014_01,Earth,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,8014,01,G,S
+6191_04,Europa,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,6191,04,A,P
+9161_01,Earth,True,55 Cancri e,38.0,False,0.0,0.0,0.0,0.0,0.0,False,9161,01,G,P
+8027_01,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,False,8027,01,G,S
+6675_02,Earth,False,PSO J318.5-22,24.0,False,61.0,0.0,0.0,0.0,1495.0,False,6675,02,E,P
+7529_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,7529,01,G,S
+3932_02,Mars,False,55 Cancri e,34.0,False,2.0,0.0,805.0,29.0,0.0,True,3932,02,D,S
+0434_01,Mars,True,TRAPPIST-1e,45.0,False,0.0,0.0,0.0,0.0,0.0,True,0434,01,F,S
+7947_01,Mars,False,TRAPPIST-1e,28.0,False,1811.0,1.0,57.0,0.0,0.0,False,7947,01,F,P
+8989_01,Europa,False,TRAPPIST-1e,17.0,False,0.0,366.0,23492.0,356.0,3.0,True,8989,01,B,P
+3832_01,Earth,False,TRAPPIST-1e,40.0,False,1387.0,614.0,1564.0,5.0,0.0,False,3832,01,G,P
+5511_01,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,5511,01,G,P
+6621_01,Earth,False,55 Cancri e,43.0,False,0.0,0.0,642.0,0.0,8.0,True,6621,01,F,P
+8050_01,Earth,False,PSO J318.5-22,30.0,False,0.0,34.0,143.0,275.0,0.0,False,8050,01,G,S
+3535_02,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,3535,02,F,S
+3318_01,Europa,False,TRAPPIST-1e,39.0,False,0.0,957.0,0.0,22.0,401.0,True,3318,01,B,S
+6380_03,Earth,False,55 Cancri e,16.0,False,2.0,511.0,0.0,0.0,1578.0,False,6380,03,F,P
+2421_01,Mars,False,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,2421,01,E,P
+9169_01,Mars,False,TRAPPIST-1e,38.0,False,48.0,2318.0,5.0,11.0,0.0,True,9169,01,D,P
+2347_03,Earth,True,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,False,2347,03,G,P
+6526_02,Earth,False,55 Cancri e,12.0,False,0.0,0.0,0.0,0.0,0.0,False,6526,02,G,P
+1426_01,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,1426,01,D,P
+3464_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,0.0,533.0,266.0,93.0,False,3464,01,G,S
+3484_01,Earth,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,False,3484,01,G,P
+1382_01,Earth,False,TRAPPIST-1e,35.0,False,0.0,1125.0,429.0,0.0,55.0,False,1382,01,E,S
+4197_01,Earth,False,TRAPPIST-1e,66.0,False,610.0,2549.0,0.0,17.0,0.0,True,4197,01,F,S
+9234_01,Earth,False,TRAPPIST-1e,49.0,False,6.0,1.0,638.0,1107.0,23.0,False,9234,01,G,P
+8770_07,Earth,False,TRAPPIST-1e,17.0,False,0.0,810.0,66.0,0.0,0.0,True,8770,07,F,P
+1434_03,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,1434,03,G,P
+2180_01,Earth,False,55 Cancri e,24.0,False,1.0,0.0,0.0,318.0,247.0,False,2180,01,F,S
+8759_02,Mars,False,TRAPPIST-1e,45.0,False,74.0,0.0,0.0,1130.0,22.0,False,8759,02,F,S
+7132_01,Earth,False,55 Cancri e,23.0,False,602.0,0.0,0.0,0.0,24.0,False,7132,01,G,S
+6268_01,Mars,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,6268,01,F,S
+9157_06,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,False,9157,06,G,S
+5606_02,Europa,False,TRAPPIST-1e,31.0,False,0.0,1219.0,7.0,104.0,1082.0,True,5606,02,B,S
+2506_03,Europa,False,55 Cancri e,23.0,False,36.0,2467.0,0.0,381.0,803.0,False,2506,03,A,P
+0134_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,14.0,730.0,0.0,0.0,True,0134,01,G,P
+6563_02,Earth,False,TRAPPIST-1e,30.0,False,0.0,123.0,0.0,1.0,784.0,False,6563,02,G,S
+8057_02,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,8057,02,B,P
+3774_03,Earth,False,TRAPPIST-1e,35.0,False,227.0,117.0,394.0,9.0,56.0,False,3774,03,F,P
+2565_01,Mars,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,2565,01,F,P
+6254_02,Europa,True,TRAPPIST-1e,59.0,False,0.0,0.0,0.0,0.0,0.0,True,6254,02,B,S
+4777_01,Earth,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,4777,01,G,S
+1727_02,Mars,False,55 Cancri e,52.0,False,1279.0,0.0,1061.0,359.0,0.0,False,1727,02,D,P
+6792_01,Mars,False,TRAPPIST-1e,41.0,False,145.0,0.0,2383.0,30.0,40.0,True,6792,01,F,P
+3042_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,0.0,301.0,0.0,437.0,False,3042,01,F,S
+3384_01,Earth,False,TRAPPIST-1e,18.0,False,1.0,56.0,0.0,602.0,205.0,False,3384,01,F,P
+1823_01,Earth,False,TRAPPIST-1e,67.0,False,143.0,68.0,496.0,182.0,9.0,True,1823,01,F,S
+1597_01,Earth,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,1597,01,G,P
+1829_03,Europa,False,TRAPPIST-1e,22.0,False,0.0,8882.0,21.0,2204.0,19.0,True,1829,03,D,P
+4001_06,Earth,False,55 Cancri e,5.0,False,0.0,0.0,0.0,0.0,0.0,True,4001,06,G,S
+8729_02,Europa,False,TRAPPIST-1e,20.0,False,0.0,7759.0,18.0,4925.0,12685.0,False,8729,02,E,P
+0088_01,Mars,True,PSO J318.5-22,45.0,False,0.0,0.0,0.0,0.0,0.0,True,0088,01,E,S
+4197_03,Earth,False,TRAPPIST-1e,19.0,False,1620.0,0.0,4.0,0.0,82.0,False,4197,03,G,S
+1062_01,Earth,False,TRAPPIST-1e,26.0,False,0.0,773.0,48.0,0.0,149.0,False,1062,01,F,P
+7104_02,Europa,False,TRAPPIST-1e,42.0,False,159.0,4387.0,2.0,3.0,485.0,True,7104,02,C,P
+7515_01,Mars,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,False,7515,01,F,S
+6066_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,357.0,2366.0,1612.0,2137.0,False,6066,01,C,S
+8217_01,Earth,False,TRAPPIST-1e,49.0,False,0.0,4.0,50.0,0.0,746.0,False,8217,01,F,S
+7490_01,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,7490,01,G,S
+8097_01,Europa,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,8097,01,B,S
+3201_01,Earth,False,TRAPPIST-1e,21.0,False,330.0,11.0,0.0,0.0,398.0,False,3201,01,F,P
+8057_01,Europa,True,TRAPPIST-1e,65.0,False,0.0,0.0,0.0,0.0,0.0,True,8057,01,B,P
+8147_03,Earth,False,TRAPPIST-1e,42.0,False,18.0,5.0,470.0,356.0,57.0,False,8147,03,G,P
+8523_01,Europa,False,55 Cancri e,56.0,False,53.0,3033.0,0.0,140.0,6102.0,False,8523,01,C,S
+0330_02,Europa,False,TRAPPIST-1e,32.0,False,247.0,4651.0,0.0,46.0,202.0,True,0330,02,C,S
+2010_01,Earth,True,PSO J318.5-22,33.0,False,0.0,0.0,0.0,0.0,0.0,True,2010,01,G,P
+8770_03,Earth,False,PSO J318.5-22,14.0,False,476.0,14.0,0.0,328.0,8.0,False,8770,03,F,P
+0983_01,Earth,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,0983,01,G,S
+7830_03,Earth,False,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,17.0,655.0,False,7830,03,G,S
+7608_01,Mars,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,7608,01,F,S
+0463_01,Mars,False,TRAPPIST-1e,34.0,False,865.0,0.0,257.0,0.0,35.0,False,0463,01,F,P
+5826_01,Earth,True,55 Cancri e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,5826,01,E,P
+3688_03,Mars,True,TRAPPIST-1e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,3688,03,F,S
+0189_01,Earth,False,55 Cancri e,49.0,False,84.0,3.0,401.0,202.0,98.0,False,0189,01,E,P
+1403_01,Earth,False,TRAPPIST-1e,18.0,False,1656.0,0.0,0.0,0.0,0.0,False,1403,01,E,P
+5737_02,Europa,False,TRAPPIST-1e,35.0,False,0.0,7636.0,0.0,353.0,705.0,True,5737,02,C,S
+7878_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,32.0,0.0,673.0,False,7878,01,G,P
+2317_01,Earth,False,TRAPPIST-1e,39.0,False,0.0,454.0,0.0,454.0,0.0,False,2317,01,G,S
+4030_02,Earth,True,TRAPPIST-1e,10.0,False,0.0,0.0,0.0,0.0,0.0,False,4030,02,G,S
+5885_03,Earth,False,TRAPPIST-1e,29.0,False,0.0,2395.0,7.0,20.0,6.0,True,5885,03,F,S
+7748_02,Europa,False,TRAPPIST-1e,39.0,True,0.0,395.0,0.0,1012.0,1080.0,False,7748,02,A,S
+3442_01,Earth,False,TRAPPIST-1e,37.0,False,503.0,0.0,26.0,0.0,116.0,False,3442,01,F,P
+5248_01,Earth,False,TRAPPIST-1e,28.0,False,607.0,0.0,0.0,227.0,0.0,True,5248,01,G,S
+0453_03,Europa,True,TRAPPIST-1e,74.0,False,0.0,0.0,0.0,0.0,0.0,True,0453,03,B,S
+1144_01,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,1144,01,G,S
+6036_03,Europa,False,TRAPPIST-1e,27.0,False,0.0,1857.0,0.0,778.0,587.0,True,6036,03,C,S
+3911_03,Earth,True,PSO J318.5-22,18.0,False,0.0,0.0,0.0,0.0,0.0,True,3911,03,G,S
+0848_02,Mars,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,0848,02,F,P
+7630_01,Earth,False,55 Cancri e,48.0,False,0.0,172.0,115.0,1.0,645.0,False,7630,01,F,P
+2082_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,0.0,4.0,35.0,769.0,False,2082,01,G,P
+8605_01,Europa,False,TRAPPIST-1e,67.0,False,0.0,82.0,0.0,2279.0,293.0,False,8605,01,C,S
+8922_01,Earth,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,8922,01,G,P
+3867_01,Earth,False,TRAPPIST-1e,56.0,False,3.0,0.0,768.0,0.0,0.0,True,3867,01,F,P
+4168_02,Earth,False,TRAPPIST-1e,28.0,False,0.0,241.0,6.0,0.0,542.0,False,4168,02,E,P
+2452_01,Earth,False,55 Cancri e,42.0,False,526.0,2.0,28.0,161.0,0.0,False,2452,01,F,S
+5209_01,Earth,False,TRAPPIST-1e,26.0,False,168.0,0.0,382.0,166.0,0.0,True,5209,01,F,S
+6608_01,Earth,False,TRAPPIST-1e,21.0,False,588.0,0.0,17.0,0.0,1548.0,False,6608,01,F,P
+6186_01,Mars,False,TRAPPIST-1e,19.0,True,61.0,783.0,110.0,0.0,0.0,True,6186,01,E,P
+7905_03,Europa,False,55 Cancri e,26.0,False,1432.0,1283.0,0.0,178.0,5034.0,False,7905,03,C,S
+6380_01,Earth,False,TRAPPIST-1e,37.0,False,0.0,959.0,8.0,20.0,169.0,False,6380,01,F,P
+4252_01,Earth,False,TRAPPIST-1e,15.0,False,156.0,1.0,1132.0,192.0,33.0,True,4252,01,F,S
+1937_01,Earth,False,TRAPPIST-1e,47.0,False,7.0,877.0,17.0,0.0,0.0,False,1937,01,F,S
+6739_01,Earth,False,TRAPPIST-1e,44.0,False,0.0,714.0,174.0,0.0,0.0,True,6739,01,G,S
+2602_01,Mars,True,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,0.0,0.0,False,2602,01,E,P
+5167_01,Earth,False,TRAPPIST-1e,47.0,False,1.0,17.0,0.0,1069.0,0.0,False,5167,01,F,S
+6027_01,Europa,False,TRAPPIST-1e,36.0,False,0.0,1828.0,9058.0,1.0,2.0,True,6027,01,B,S
+7810_01,Earth,False,TRAPPIST-1e,22.0,False,769.0,0.0,0.0,1.0,729.0,False,7810,01,F,S
+9195_02,Mars,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,9195,02,F,S
+4061_01,Mars,False,TRAPPIST-1e,30.0,False,1851.0,0.0,378.0,0.0,155.0,False,4061,01,D,S
+1420_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,False,1420,01,E,S
+1186_04,Earth,False,TRAPPIST-1e,48.0,False,0.0,33.0,654.0,0.0,113.0,True,1186,04,F,S
+2347_01,Earth,False,55 Cancri e,28.0,False,613.0,22.0,0.0,0.0,0.0,False,2347,01,F,P
+3997_01,Earth,False,55 Cancri e,25.0,False,0.0,83.0,0.0,439.0,0.0,False,3997,01,G,S
+3711_01,Mars,True,TRAPPIST-1e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,3711,01,F,S
+2067_02,Europa,False,TRAPPIST-1e,27.0,True,0.0,0.0,72.0,668.0,2713.0,False,2067,02,C,P
+4482_05,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,4482,05,G,S
+7257_01,Earth,True,55 Cancri e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,7257,01,G,P
+1976_04,Europa,False,TRAPPIST-1e,39.0,False,1.0,2972.0,0.0,3175.0,1.0,False,1976,04,B,S
+0334_01,Mars,False,TRAPPIST-1e,29.0,False,5715.0,2.0,211.0,1476.0,0.0,False,0334,01,F,S
+5602_01,Europa,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,5602,01,B,P
+5268_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,56.0,0.0,0.0,2.0,True,5268,01,F,S
+4977_01,Earth,False,TRAPPIST-1e,46.0,False,0.0,4.0,834.0,0.0,32.0,True,4977,01,F,S
+4371_04,Europa,False,TRAPPIST-1e,25.0,False,0.0,4384.0,4285.0,812.0,360.0,True,4371,04,C,S
+6309_05,Earth,False,55 Cancri e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,6309,05,G,S
+0267_01,Earth,False,TRAPPIST-1e,13.0,False,118.0,0.0,0.0,754.0,1.0,False,0267,01,F,S
+6200_03,Europa,False,55 Cancri e,25.0,False,2026.0,4929.0,0.0,1179.0,10270.0,False,6200,03,B,S
+1457_01,Earth,False,TRAPPIST-1e,61.0,False,0.0,368.0,3.0,4422.0,0.0,False,1457,01,E,S
+4083_01,Europa,False,TRAPPIST-1e,21.0,False,0.0,6190.0,1828.0,7.0,35.0,True,4083,01,C,S
+1500_06,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,1500,06,G,S
+7646_03,Europa,False,55 Cancri e,24.0,False,145.0,4224.0,0.0,5.0,61.0,True,7646,03,C,S
+7137_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,134.0,482.0,0.0,27.0,False,7137,01,F,P
+2032_01,Mars,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,2032,01,F,P
+4099_01,Earth,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,4099,01,G,P
+4424_01,Mars,False,TRAPPIST-1e,19.0,False,30.0,0.0,42.0,3565.0,7.0,False,4424,01,E,S
+1185_01,Mars,False,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,679.0,0.0,False,1185,01,E,P
+1928_01,Earth,False,PSO J318.5-22,21.0,False,0.0,0.0,107.0,166.0,388.0,True,1928,01,E,S
+4932_02,Mars,True,55 Cancri e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,4932,02,F,P
+7821_01,Earth,False,TRAPPIST-1e,23.0,False,535.0,3.0,17.0,0.0,214.0,False,7821,01,G,S
+5552_02,Mars,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,5552,02,F,P
+8164_01,Earth,False,TRAPPIST-1e,31.0,False,0.0,918.0,0.0,0.0,900.0,False,8164,01,G,S
+3977_01,Earth,False,TRAPPIST-1e,19.0,False,46.0,0.0,675.0,0.0,0.0,True,3977,01,E,P
+1308_02,Europa,False,55 Cancri e,30.0,False,278.0,3300.0,0.0,8145.0,2519.0,False,1308,02,E,S
+5235_01,Earth,False,TRAPPIST-1e,29.0,False,30.0,0.0,605.0,267.0,6.0,False,5235,01,G,P
+5608_01,Earth,False,TRAPPIST-1e,14.0,False,30.0,757.0,115.0,0.0,0.0,True,5608,01,F,P
+8343_01,Earth,False,TRAPPIST-1e,27.0,False,1403.0,169.0,1081.0,0.0,0.0,False,8343,01,F,P
+2537_01,Earth,False,PSO J318.5-22,23.0,False,0.0,9.0,292.0,35.0,349.0,True,2537,01,E,P
+8149_01,Earth,True,PSO J318.5-22,26.0,False,0.0,0.0,0.0,0.0,0.0,False,8149,01,G,P
+5497_02,Europa,False,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,5497,02,B,S
+5133_05,Earth,False,TRAPPIST-1e,26.0,False,0.0,910.0,13.0,10.0,15.0,False,5133,05,F,P
+5975_01,Europa,True,55 Cancri e,43.0,False,0.0,0.0,0.0,0.0,0.0,True,5975,01,E,P
+5133_07,Earth,False,TRAPPIST-1e,26.0,False,1528.0,1.0,0.0,0.0,0.0,False,5133,07,F,P
+4213_01,Earth,False,PSO J318.5-22,23.0,False,4.0,157.0,142.0,0.0,196.0,False,4213,01,G,S
+8058_01,Earth,False,TRAPPIST-1e,29.0,False,12.0,2.0,0.0,432.0,1548.0,False,8058,01,F,P
+8466_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,5.0,0.0,687.0,10.0,False,8466,01,F,P
+2760_02,Earth,True,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,False,2760,02,G,S
+8042_01,Earth,True,55 Cancri e,21.0,False,0.0,0.0,0.0,0.0,0.0,False,8042,01,G,P
+2546_01,Earth,False,TRAPPIST-1e,36.0,False,548.0,179.0,24.0,0.0,77.0,False,2546,01,F,S
+1829_05,Europa,True,55 Cancri e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,1829,05,D,P
+0453_02,Europa,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,0453,02,B,S
+1391_01,Mars,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,1391,01,F,P
+0425_03,Mars,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,0425,03,F,P
+3862_04,Mars,False,TRAPPIST-1e,13.0,False,974.0,0.0,1883.0,0.0,505.0,False,3862,04,D,S
+1544_01,Earth,False,TRAPPIST-1e,21.0,False,9.0,0.0,0.0,0.0,800.0,False,1544,01,G,P
+5003_01,Earth,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,False,5003,01,G,P
+3162_02,Earth,False,TRAPPIST-1e,55.0,False,0.0,0.0,5.0,0.0,2409.0,False,3162,02,F,S
+6126_01,Europa,True,55 Cancri e,50.0,False,0.0,0.0,0.0,0.0,0.0,True,6126,01,C,P
+1576_01,Mars,False,TRAPPIST-1e,28.0,False,641.0,0.0,372.0,0.0,16.0,False,1576,01,E,P
+0179_02,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,0179,02,G,P
+6096_02,Mars,False,TRAPPIST-1e,13.0,False,1119.0,11.0,1326.0,0.0,0.0,True,6096,02,F,S
+2161_01,Mars,True,TRAPPIST-1e,43.0,False,0.0,0.0,0.0,0.0,0.0,True,2161,01,F,P
+5266_01,Europa,False,55 Cancri e,20.0,False,0.0,290.0,0.0,1866.0,217.0,False,5266,01,A,S
+2928_03,Europa,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,True,2928,03,B,P
+6718_02,Earth,True,TRAPPIST-1e,5.0,False,0.0,0.0,0.0,0.0,0.0,False,6718,02,G,P
+8023_02,Europa,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,8023,02,D,P
+1728_01,Earth,False,TRAPPIST-1e,38.0,False,553.0,0.0,0.0,87.0,243.0,False,1728,01,G,P
+6779_02,Europa,True,55 Cancri e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,6779,02,B,S
+6149_01,Earth,False,TRAPPIST-1e,15.0,False,1682.0,103.0,0.0,0.0,3.0,True,6149,01,G,S
+8252_01,Earth,False,55 Cancri e,29.0,False,52.0,0.0,612.0,465.0,79.0,False,8252,01,F,P
+2628_02,Europa,False,55 Cancri e,51.0,False,0.0,6.0,0.0,2085.0,67.0,False,2628,02,A,P
+7116_01,Earth,True,PSO J318.5-22,26.0,False,0.0,0.0,0.0,0.0,0.0,False,7116,01,G,P
+7353_02,Europa,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,7353,02,C,S
+6821_01,Earth,False,TRAPPIST-1e,43.0,False,142.0,1208.0,0.0,0.0,204.0,False,6821,01,F,P
+6748_02,Mars,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,6748,02,F,S
+2774_03,Earth,False,TRAPPIST-1e,13.0,False,412.0,4.0,0.0,0.0,551.0,False,2774,03,F,P
+4851_01,Earth,False,PSO J318.5-22,44.0,False,0.0,463.0,1.0,172.0,0.0,True,4851,01,F,S
+7988_01,Europa,True,TRAPPIST-1e,49.0,False,0.0,0.0,0.0,0.0,0.0,True,7988,01,B,S
+2279_01,Europa,False,55 Cancri e,47.0,False,0.0,140.0,0.0,85.0,3970.0,False,2279,01,B,S
+8552_02,Mars,False,TRAPPIST-1e,17.0,False,387.0,0.0,28.0,2183.0,0.0,False,8552,02,F,P
+8988_02,Earth,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,8988,02,G,S
+5561_04,Europa,False,TRAPPIST-1e,43.0,False,7.0,494.0,2473.0,443.0,71.0,False,5561,04,A,P
+3371_01,Earth,False,TRAPPIST-1e,42.0,False,0.0,3.0,0.0,898.0,1.0,False,3371,01,F,P
+1758_01,Earth,False,TRAPPIST-1e,55.0,False,587.0,0.0,0.0,318.0,3.0,False,1758,01,G,S
+5541_01,Mars,True,TRAPPIST-1e,20.0,False,0.0,0.0,0.0,0.0,0.0,True,5541,01,F,P
+7592_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,1586.0,0.0,False,7592,01,F,S
+5221_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,528.0,8.0,153.0,0.0,False,5221,01,F,P
+4450_03,Europa,True,55 Cancri e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,4450,03,C,P
+5828_01,Earth,False,TRAPPIST-1e,21.0,False,621.0,0.0,0.0,0.0,0.0,False,5828,01,G,P
+5414_03,Earth,False,TRAPPIST-1e,22.0,False,0.0,824.0,0.0,0.0,411.0,False,5414,03,F,P
+7908_01,Europa,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,7908,01,B,S
+6028_01,Europa,False,55 Cancri e,27.0,False,0.0,1801.0,0.0,304.0,1393.0,False,6028,01,A,P
+7775_01,Europa,False,55 Cancri e,28.0,False,7.0,489.0,0.0,4.0,6027.0,False,7775,01,C,P
+9104_01,Europa,True,55 Cancri e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,9104,01,C,P
+0337_03,Mars,False,55 Cancri e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,0337,03,F,S
+7257_02,Earth,False,TRAPPIST-1e,27.0,False,0.0,1.0,12.0,0.0,779.0,False,7257,02,E,P
+2172_01,Earth,False,PSO J318.5-22,23.0,False,0.0,774.0,0.0,0.0,0.0,True,2172,01,G,S
+0474_01,Earth,True,55 Cancri e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,0474,01,G,S
+8606_03,Earth,False,TRAPPIST-1e,26.0,False,0.0,0.0,148.0,551.0,89.0,False,8606,03,E,S
+4017_04,Mars,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,False,4017,04,E,S
+9107_01,Earth,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,False,9107,01,G,S
+6472_01,Europa,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,6472,01,B,S
+0359_01,Earth,False,PSO J318.5-22,26.0,False,148.0,0.0,453.0,0.0,88.0,False,0359,01,F,S
+4587_01,Europa,False,TRAPPIST-1e,27.0,False,0.0,4020.0,0.0,1635.0,4899.0,False,4587,01,A,P
+3001_01,Europa,False,55 Cancri e,38.0,True,0.0,1577.0,0.0,425.0,4359.0,False,3001,01,C,P
+0336_01,Earth,False,TRAPPIST-1e,44.0,False,695.0,1.0,16.0,0.0,0.0,False,0336,01,F,P
+4448_01,Earth,False,TRAPPIST-1e,40.0,False,0.0,0.0,2414.0,0.0,0.0,True,4448,01,F,P
+6894_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,6894,02,F,S
+2795_01,Europa,False,TRAPPIST-1e,34.0,False,10.0,5659.0,15.0,3.0,0.0,True,2795,01,C,S
+8741_02,Europa,False,55 Cancri e,49.0,False,0.0,3853.0,0.0,245.0,178.0,True,8741,02,A,P
+7531_01,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,7531,01,B,S
+5524_01,Earth,False,55 Cancri e,36.0,False,85.0,0.0,545.0,15.0,0.0,True,5524,01,F,S
+3145_01,Mars,True,TRAPPIST-1e,49.0,False,0.0,0.0,0.0,0.0,0.0,True,3145,01,F,P
+0138_02,Earth,False,TRAPPIST-1e,34.0,False,0.0,22.0,0.0,564.0,207.0,False,0138,02,E,P
+4920_01,Earth,True,55 Cancri e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,4920,01,G,S
+5860_01,Mars,False,TRAPPIST-1e,40.0,False,7.0,0.0,6.0,1206.0,88.0,False,5860,01,F,S
+4246_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,10.0,0.0,3840.0,329.0,False,4246,01,G,P
+3662_01,Europa,False,55 Cancri e,22.0,False,0.0,171.0,2233.0,1.0,800.0,True,3662,01,B,S
+2860_01,Earth,False,PSO J318.5-22,18.0,False,154.0,22.0,77.0,1053.0,0.0,True,2860,01,F,S
+1040_01,Earth,False,PSO J318.5-22,15.0,False,521.0,162.0,62.0,5.0,0.0,True,1040,01,G,S
+3739_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,312.0,2.0,76.0,418.0,False,3739,01,G,S
+0806_02,Earth,False,TRAPPIST-1e,1.0,False,0.0,0.0,0.0,0.0,0.0,True,0806,02,G,S
+6162_01,Earth,False,55 Cancri e,22.0,False,0.0,0.0,1.0,575.0,0.0,False,6162,01,F,S
+1829_06,Europa,False,TRAPPIST-1e,29.0,False,0.0,699.0,0.0,0.0,1955.0,False,1829,06,D,P
+8503_02,Europa,False,TRAPPIST-1e,31.0,False,0.0,529.0,0.0,0.0,3884.0,False,8503,02,B,P
+3710_02,Earth,False,TRAPPIST-1e,8.0,False,0.0,0.0,0.0,0.0,0.0,False,3710,02,G,P
+8900_01,Earth,False,TRAPPIST-1e,19.0,False,23.0,659.0,0.0,15.0,113.0,False,8900,01,G,P
+7907_01,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,7907,01,F,S
+7824_01,Earth,False,PSO J318.5-22,18.0,False,0.0,76.0,0.0,993.0,6.0,False,7824,01,F,P
+4182_01,Europa,False,55 Cancri e,33.0,False,0.0,2020.0,0.0,1817.0,182.0,False,4182,01,A,S
+3225_01,Europa,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,3225,01,C,S
+1816_01,Europa,False,TRAPPIST-1e,60.0,True,1891.0,640.0,0.0,360.0,52.0,True,1816,01,C,S
+6698_01,Earth,False,PSO J318.5-22,31.0,False,239.0,321.0,0.0,0.0,124.0,False,6698,01,F,P
+1214_01,Earth,True,55 Cancri e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,1214,01,G,P
+8452_04,Europa,False,TRAPPIST-1e,36.0,False,0.0,1055.0,18.0,1669.0,49.0,True,8452,04,C,P
+8586_01,Mars,False,55 Cancri e,24.0,False,0.0,0.0,396.0,256.0,1482.0,False,8586,01,E,P
+2417_01,Earth,False,TRAPPIST-1e,32.0,False,11.0,31.0,0.0,836.0,9.0,False,2417,01,G,P
+0108_03,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,0108,03,G,S
+4369_01,Earth,False,TRAPPIST-1e,19.0,False,857.0,0.0,0.0,0.0,0.0,False,4369,01,F,S
+7190_01,Earth,True,55 Cancri e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,7190,01,G,S
+6020_02,Earth,True,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,6020,02,G,P
+7320_01,Earth,False,TRAPPIST-1e,26.0,False,814.0,0.0,29.0,16.0,181.0,False,7320,01,F,P
+7940_01,Earth,False,TRAPPIST-1e,40.0,False,580.0,0.0,447.0,6.0,0.0,False,7940,01,F,S
+4169_01,Europa,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,4169,01,D,P
+7322_01,Earth,False,TRAPPIST-1e,63.0,False,0.0,0.0,424.0,0.0,2027.0,False,7322,01,F,S
+4030_01,Earth,False,TRAPPIST-1e,2.0,False,0.0,0.0,0.0,0.0,0.0,True,4030,01,G,S
+6905_02,Earth,False,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,938.0,44.0,False,6905,02,E,S
+7525_02,Europa,True,55 Cancri e,61.0,False,0.0,0.0,0.0,0.0,0.0,True,7525,02,C,S
+5794_01,Europa,False,TRAPPIST-1e,45.0,False,0.0,1202.0,149.0,1472.0,3379.0,False,5794,01,D,P
+1878_01,Earth,False,TRAPPIST-1e,49.0,False,0.0,0.0,0.0,724.0,0.0,False,1878,01,F,P
+1029_01,Mars,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,1029,01,F,P
+2019_02,Europa,False,55 Cancri e,20.0,False,0.0,162.0,0.0,148.0,7619.0,False,2019,02,B,S
+3174_02,Mars,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,3174,02,F,P
+1738_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,19.0,467.0,0.0,False,1738,01,E,S
+0435_01,Earth,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,0435,01,G,S
+2092_02,Mars,False,TRAPPIST-1e,43.0,False,546.0,0.0,41.0,710.0,0.0,False,2092,02,E,S
+6549_01,Mars,False,TRAPPIST-1e,31.0,False,1979.0,0.0,2.0,112.0,0.0,False,6549,01,F,S
+5020_01,Earth,False,PSO J318.5-22,18.0,False,648.0,19.0,0.0,0.0,4.0,True,5020,01,F,S
+5251_01,Mars,False,TRAPPIST-1e,33.0,False,705.0,0.0,1905.0,13.0,0.0,True,5251,01,F,P
+5246_01,Earth,True,TRAPPIST-1e,57.0,False,0.0,0.0,0.0,0.0,0.0,True,5246,01,G,P
+8860_02,Earth,True,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,8860,02,F,P
+0453_01,Europa,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,0453,01,B,S
+5771_01,Earth,False,TRAPPIST-1e,47.0,False,0.0,868.0,0.0,4.0,0.0,True,5771,01,G,S
+8969_01,Europa,False,55 Cancri e,21.0,False,0.0,846.0,4407.0,0.0,2491.0,True,8969,01,C,P
+8618_02,Europa,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,8618,02,B,S
+6928_02,Earth,False,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,False,6928,02,G,S
+2544_01,Europa,False,55 Cancri e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,2544,01,B,S
+2573_01,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,2573,01,C,P
+2532_02,Mars,True,TRAPPIST-1e,69.0,False,0.0,0.0,0.0,0.0,0.0,True,2532,02,F,S
+3706_01,Mars,False,TRAPPIST-1e,16.0,False,424.0,0.0,246.0,370.0,0.0,False,3706,01,F,P
+8000_01,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,8000,01,G,S
+8267_02,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8267,02,F,P
+3258_01,Earth,True,TRAPPIST-1e,9.0,False,0.0,0.0,0.0,0.0,0.0,False,3258,01,G,P
+6801_01,Europa,False,TRAPPIST-1e,50.0,True,0.0,7293.0,136.0,97.0,440.0,True,6801,01,B,S
+2769_01,Earth,False,PSO J318.5-22,22.0,False,0.0,837.0,192.0,0.0,0.0,False,2769,01,F,P
+0998_01,Europa,False,TRAPPIST-1e,56.0,False,0.0,7447.0,0.0,253.0,35.0,True,0998,01,C,P
+7085_01,Mars,False,TRAPPIST-1e,62.0,False,453.0,1.0,1911.0,0.0,0.0,False,7085,01,F,P
+7453_01,Europa,True,55 Cancri e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,7453,01,C,S
+6075_01,Europa,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,6075,01,B,P
+3562_01,Mars,False,55 Cancri e,21.0,False,2581.0,354.0,1158.0,139.0,548.0,False,3562,01,E,P
+5535_02,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,5535,02,G,S
+8344_03,Mars,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,8344,03,D,S
+7438_01,Earth,False,55 Cancri e,42.0,False,0.0,279.0,30.0,409.0,0.0,True,7438,01,E,P
+4429_01,Mars,False,TRAPPIST-1e,16.0,False,546.0,90.0,23.0,513.0,0.0,False,4429,01,E,S
+6191_02,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,6191,02,A,P
+2281_01,Earth,False,TRAPPIST-1e,6.0,False,0.0,0.0,0.0,0.0,0.0,True,2281,01,E,P
+5814_04,Mars,False,TRAPPIST-1e,27.0,False,89.0,888.0,51.0,5.0,0.0,True,5814,04,D,S
+8901_01,Europa,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,8901,01,B,S
+8368_02,Earth,False,55 Cancri e,49.0,False,336.0,64.0,377.0,0.0,0.0,True,8368,02,F,P
+4472_01,Earth,False,PSO J318.5-22,24.0,False,0.0,266.0,1455.0,59.0,0.0,False,4472,01,G,P
+8796_04,Earth,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,False,8796,04,G,S
+8796_07,Earth,False,TRAPPIST-1e,34.0,False,14.0,748.0,0.0,41.0,0.0,True,8796,07,F,S
+4498_05,Earth,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,4498,05,G,S
+6810_05,Mars,True,55 Cancri e,68.0,False,0.0,0.0,0.0,0.0,0.0,True,6810,05,E,S
+0608_01,Earth,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,0608,01,G,P
+8693_01,Earth,True,PSO J318.5-22,27.0,False,0.0,0.0,0.0,0.0,0.0,True,8693,01,G,P
+5812_05,Earth,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,5812,05,G,S
+6625_02,Earth,False,55 Cancri e,15.0,False,3.0,854.0,23.0,0.0,0.0,False,6625,02,F,P
+1407_02,Earth,False,PSO J318.5-22,17.0,False,8.0,222.0,3.0,401.0,0.0,True,1407,02,F,P
+7761_02,Earth,True,55 Cancri e,5.0,False,0.0,0.0,0.0,0.0,0.0,True,7761,02,G,P
+6283_02,Earth,False,TRAPPIST-1e,27.0,False,2.0,3.0,93.0,6.0,540.0,False,6283,02,F,S
+3383_01,Earth,False,55 Cancri e,35.0,False,1.0,0.0,37.0,719.0,0.0,False,3383,01,F,P
+0545_01,Earth,False,TRAPPIST-1e,23.0,False,59.0,0.0,0.0,681.0,0.0,False,0545,01,F,P
+5842_01,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,5842,01,C,S
+1580_02,Earth,False,TRAPPIST-1e,18.0,False,428.0,0.0,36.0,0.0,424.0,False,1580,02,G,S
+6463_01,Earth,False,TRAPPIST-1e,24.0,False,1256.0,2.0,8.0,1530.0,0.0,False,6463,01,F,S
+0192_01,Earth,True,TRAPPIST-1e,1.0,False,0.0,0.0,0.0,0.0,0.0,True,0192,01,G,P
+4181_05,Europa,False,55 Cancri e,31.0,False,2.0,8747.0,0.0,4840.0,14485.0,False,4181,05,C,P
+1086_04,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,641.0,0.0,True,1086,04,E,P
+4413_01,Earth,False,TRAPPIST-1e,33.0,False,0.0,0.0,232.0,0.0,622.0,False,4413,01,G,S
+3085_01,Earth,False,TRAPPIST-1e,73.0,False,0.0,0.0,0.0,153.0,556.0,False,3085,01,G,P
+5959_01,Europa,False,TRAPPIST-1e,29.0,False,1.0,2809.0,97.0,61.0,1227.0,False,5959,01,D,S
+8115_01,Europa,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,8115,01,B,S
+7367_01,Mars,False,TRAPPIST-1e,21.0,False,2611.0,0.0,103.0,4.0,0.0,False,7367,01,D,P
+3431_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,3431,01,F,P
+5052_01,Mars,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,5052,01,F,S
+4509_03,Mars,False,TRAPPIST-1e,13.0,False,27.0,0.0,3246.0,0.0,0.0,True,4509,03,D,S
+2725_01,Earth,False,TRAPPIST-1e,40.0,False,0.0,0.0,362.0,272.0,0.0,False,2725,01,F,P
+5430_01,Earth,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,False,5430,01,G,P
+6862_01,Earth,True,TRAPPIST-1e,48.0,False,0.0,0.0,0.0,0.0,0.0,True,6862,01,G,S
+8287_01,Mars,False,TRAPPIST-1e,21.0,False,1242.0,0.0,654.0,0.0,0.0,False,8287,01,E,S
+0107_01,Mars,False,TRAPPIST-1e,21.0,False,1743.0,5.0,17.0,0.0,0.0,False,0107,01,D,S
+0307_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,1359.0,0.0,0.0,True,0307,01,F,S
+3862_05,Mars,False,TRAPPIST-1e,54.0,False,149.0,981.0,215.0,0.0,0.0,True,3862,05,F,S
+3140_01,Mars,False,TRAPPIST-1e,26.0,False,912.0,0.0,43.0,0.0,0.0,False,3140,01,E,S
+5977_02,Europa,False,55 Cancri e,57.0,False,200.0,9.0,0.0,0.0,24133.0,False,5977,02,B,S
+9246_01,Earth,False,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,9246,01,G,S
+1500_07,Earth,True,TRAPPIST-1e,46.0,False,0.0,0.0,0.0,0.0,0.0,True,1500,07,G,S
+8260_01,Earth,False,55 Cancri e,19.0,False,84.0,4.0,4.0,629.0,0.0,False,8260,01,F,S
+2135_02,Earth,False,TRAPPIST-1e,23.0,False,426.0,0.0,362.0,0.0,0.0,False,2135,02,E,P
+2876_01,Earth,False,TRAPPIST-1e,42.0,False,173.0,656.0,0.0,0.0,23.0,False,2876,01,G,S
+1326_01,Mars,False,TRAPPIST-1e,30.0,False,1450.0,0.0,0.0,0.0,1147.0,False,1326,01,F,S
+6827_04,Europa,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,6827,04,A,S
+2697_01,Mars,False,TRAPPIST-1e,27.0,False,1893.0,487.0,4.0,0.0,0.0,False,2697,01,D,S
+3981_01,Earth,False,PSO J318.5-22,33.0,False,400.0,270.0,33.0,0.0,0.0,False,3981,01,F,S
+5250_01,Mars,True,TRAPPIST-1e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,5250,01,F,S
+7121_02,Europa,True,55 Cancri e,22.0,False,0.0,0.0,0.0,0.0,0.0,True,7121,02,B,S
+4415_01,Mars,False,TRAPPIST-1e,45.0,False,941.0,281.0,36.0,12.0,39.0,False,4415,01,F,S
+1661_03,Europa,True,TRAPPIST-1e,48.0,False,0.0,0.0,0.0,0.0,0.0,True,1661,03,A,S
+0201_02,Europa,True,TRAPPIST-1e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,0201,02,B,S
+1381_01,Earth,True,PSO J318.5-22,20.0,False,0.0,0.0,0.0,0.0,0.0,True,1381,01,G,S
+6882_01,Mars,True,55 Cancri e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,6882,01,F,P
+4613_01,Europa,True,TRAPPIST-1e,40.0,False,0.0,0.0,0.0,0.0,0.0,True,4613,01,B,P
+1002_02,Mars,False,TRAPPIST-1e,42.0,False,1050.0,0.0,715.0,0.0,3.0,False,1002,02,F,S
+4032_01,Earth,False,PSO J318.5-22,13.0,False,0.0,0.0,0.0,0.0,0.0,True,4032,01,G,P
+4741_01,Mars,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,4741,01,F,P
+4941_01,Mars,False,TRAPPIST-1e,35.0,False,988.0,0.0,830.0,2.0,0.0,False,4941,01,F,P
+2454_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,157.0,644.0,False,2454,01,F,P
+6323_01,Europa,False,55 Cancri e,48.0,False,3.0,4089.0,0.0,4368.0,147.0,False,6323,01,C,S
+1736_01,Earth,True,PSO J318.5-22,22.0,False,0.0,0.0,0.0,0.0,0.0,False,1736,01,G,P
+0477_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,5.0,0.0,1619.0,0.0,False,0477,01,E,P
+5987_01,Earth,False,TRAPPIST-1e,29.0,False,0.0,5.0,6.0,0.0,0.0,True,5987,01,G,S
+7197_01,Mars,False,TRAPPIST-1e,51.0,False,106.0,1942.0,115.0,0.0,0.0,False,7197,01,F,S
+8820_01,Earth,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,8820,01,G,P
+3363_01,Earth,False,TRAPPIST-1e,20.0,False,1.0,52.0,533.0,0.0,1022.0,False,3363,01,E,P
+1410_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,567.0,896.0,0.0,122.0,False,1410,01,F,P
+6174_02,Earth,True,PSO J318.5-22,4.0,False,0.0,0.0,0.0,0.0,0.0,True,6174,02,G,P
+7186_03,Europa,False,TRAPPIST-1e,44.0,False,0.0,0.0,16.0,72.0,4304.0,False,7186,03,E,P
+3408_01,Earth,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,3408,01,G,S
+3024_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,0.0,1752.0,187.0,0.0,True,3024,01,F,P
+7561_01,Earth,False,TRAPPIST-1e,18.0,False,388.0,182.0,0.0,66.0,140.0,False,7561,01,F,S
+3284_01,Earth,True,PSO J318.5-22,17.0,False,0.0,0.0,0.0,0.0,0.0,True,3284,01,G,P
+5857_01,Europa,False,TRAPPIST-1e,27.0,False,0.0,2.0,64.0,139.0,3831.0,False,5857,01,E,S
+5375_02,Europa,True,TRAPPIST-1e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,5375,02,C,S
+7008_01,Earth,False,TRAPPIST-1e,23.0,False,779.0,7.0,9.0,9.0,0.0,False,7008,01,F,S
+4196_01,Earth,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,4196,01,G,S
+6997_02,Mars,False,TRAPPIST-1e,24.0,False,2261.0,0.0,95.0,10.0,0.0,False,6997,02,F,P
+5116_02,Mars,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,5116,02,F,S
+2934_01,Earth,False,PSO J318.5-22,20.0,False,0.0,689.0,0.0,0.0,0.0,False,2934,01,F,S
+7973_01,Earth,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,7973,01,C,S
+6827_02,Europa,True,TRAPPIST-1e,14.0,False,0.0,0.0,0.0,0.0,0.0,True,6827,02,A,S
+7260_01,Earth,False,TRAPPIST-1e,22.0,False,401.0,0.0,196.0,0.0,126.0,False,7260,01,F,S
+2384_03,Earth,False,55 Cancri e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,2384,03,G,S
+6787_02,Earth,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,False,6787,02,F,P
+5610_02,Europa,False,55 Cancri e,54.0,True,0.0,7996.0,0.0,4549.0,10206.0,False,5610,02,B,S
+7565_03,Europa,False,55 Cancri e,25.0,False,0.0,772.0,0.0,125.0,5913.0,False,7565,03,B,P
+6137_03,Earth,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,6137,03,G,S
+5097_03,Earth,False,55 Cancri e,51.0,False,6.0,0.0,706.0,0.0,0.0,True,5097,03,F,P
+9248_01,Earth,False,55 Cancri e,38.0,False,28.0,1208.0,973.0,207.0,0.0,True,9248,01,F,S
+4934_01,Earth,False,TRAPPIST-1e,31.0,False,210.0,20.0,0.0,1027.0,199.0,False,4934,01,F,P
+2737_02,Europa,False,TRAPPIST-1e,26.0,False,2381.0,1772.0,0.0,0.0,2618.0,False,2737,02,C,S
+6561_02,Earth,False,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,6561,02,B,S
+4338_02,Europa,False,TRAPPIST-1e,41.0,False,0.0,545.0,0.0,2740.0,293.0,True,4338,02,C,S
+4898_01,Earth,False,TRAPPIST-1e,28.0,False,647.0,1.0,32.0,71.0,140.0,True,4898,01,F,S
+8313_01,Earth,False,TRAPPIST-1e,30.0,False,467.0,0.0,0.0,0.0,287.0,False,8313,01,G,S
+2071_02,Europa,False,55 Cancri e,28.0,False,167.0,2406.0,71.0,283.0,650.0,True,2071,02,C,S
+1969_01,Europa,False,55 Cancri e,27.0,False,0.0,21066.0,0.0,2448.0,2293.0,True,1969,01,C,S
+5756_04,Earth,False,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,False,5756,04,F,P
+5494_01,Earth,False,TRAPPIST-1e,22.0,False,658.0,0.0,0.0,161.0,3.0,True,5494,01,F,S
+0425_01,Mars,False,TRAPPIST-1e,37.0,False,1094.0,2.0,26.0,34.0,1.0,False,0425,01,F,P
+0846_01,Earth,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,False,0846,01,G,S
+4617_01,Earth,False,TRAPPIST-1e,53.0,False,19.0,81.0,85.0,768.0,489.0,False,4617,01,F,S
+2301_02,Earth,False,55 Cancri e,37.0,False,1508.0,0.0,0.0,1.0,0.0,False,2301,02,G,S
+0278_02,Earth,False,TRAPPIST-1e,45.0,False,0.0,97.0,0.0,14.0,333.0,False,0278,02,G,P
+4827_01,Earth,True,PSO J318.5-22,30.0,False,0.0,0.0,0.0,0.0,0.0,True,4827,01,G,S
+4862_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,871.0,17.0,0.0,0.0,False,4862,01,G,P
+1786_01,Earth,False,TRAPPIST-1e,51.0,False,28.0,94.0,0.0,34.0,638.0,False,1786,01,F,S
+7832_01,Mars,False,TRAPPIST-1e,19.0,False,1823.0,36.0,81.0,0.0,0.0,False,7832,01,D,S
+3592_02,Mars,False,TRAPPIST-1e,21.0,False,354.0,113.0,0.0,487.0,0.0,False,3592,02,E,P
+5052_02,Mars,False,55 Cancri e,23.0,False,228.0,1451.0,912.0,3.0,0.0,True,5052,02,F,S
+0092_03,Earth,True,TRAPPIST-1e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,0092,03,G,P
+0512_02,Europa,True,TRAPPIST-1e,55.0,False,0.0,0.0,0.0,0.0,0.0,True,0512,02,D,S
+0437_02,Earth,False,PSO J318.5-22,40.0,False,7.0,0.0,840.0,26.0,0.0,False,0437,02,F,S
+2520_01,Europa,False,TRAPPIST-1e,59.0,False,0.0,5407.0,0.0,285.0,1135.0,False,2520,01,C,P
+1690_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,26.0,88.0,5.0,754.0,False,1690,01,F,P
+5454_01,Mars,False,TRAPPIST-1e,27.0,False,848.0,1497.0,2.0,0.0,0.0,False,5454,01,E,P
+8862_05,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8862,05,C,S
+4333_01,Europa,False,55 Cancri e,28.0,False,0.0,3345.0,0.0,2143.0,27.0,False,4333,01,B,P
+2067_01,Europa,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,2067,01,C,P
+0770_05,Earth,False,55 Cancri e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,0770,05,G,S
+7585_04,Europa,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,7585,04,C,S
+5557_01,Earth,True,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,5557,01,G,P
+5860_03,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,5860,03,F,S
+8032_01,Europa,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,8032,01,A,P
+2140_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,0.0,698.0,0.0,0.0,True,2140,01,F,P
+4319_01,Earth,False,TRAPPIST-1e,48.0,False,2.0,0.0,83.0,589.0,233.0,False,4319,01,G,P
+6000_02,Mars,False,TRAPPIST-1e,41.0,False,1.0,0.0,808.0,0.0,0.0,False,6000,02,D,P
+8989_02,Europa,True,55 Cancri e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,8989,02,B,P
+9046_02,Europa,False,TRAPPIST-1e,25.0,False,6899.0,265.0,0.0,2234.0,2090.0,False,9046,02,C,S
+8511_01,Earth,False,PSO J318.5-22,51.0,False,590.0,28.0,73.0,0.0,82.0,False,8511,01,G,S
+1283_01,Earth,False,TRAPPIST-1e,19.0,False,6.0,0.0,1.0,714.0,0.0,False,1283,01,G,S
+6246_01,Mars,False,TRAPPIST-1e,28.0,False,0.0,0.0,129.0,0.0,0.0,False,6246,01,F,S
+8817_01,Earth,False,TRAPPIST-1e,19.0,False,586.0,10.0,0.0,30.0,0.0,False,8817,01,G,P
+8774_01,Earth,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,8774,01,G,S
+9072_01,Earth,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,True,9072,01,F,S
+0111_01,Europa,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,0111,01,E,S
+8544_01,Earth,False,TRAPPIST-1e,15.0,False,114.0,161.0,22.0,419.0,0.0,False,8544,01,F,S
+5354_01,Mars,False,PSO J318.5-22,49.0,False,1690.0,0.0,85.0,0.0,0.0,False,5354,01,D,S
+2549_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,2549,02,F,P
+4446_03,Europa,True,55 Cancri e,59.0,False,0.0,0.0,0.0,0.0,0.0,True,4446,03,B,S
+0103_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,17.0,True,0103,01,F,S
+2935_01,Europa,False,TRAPPIST-1e,33.0,False,0.0,28.0,0.0,6841.0,543.0,False,2935,01,T,P
+9272_02,Earth,False,TRAPPIST-1e,21.0,False,86.0,3.0,149.0,208.0,329.0,False,9272,02,F,P
+1584_01,Earth,False,TRAPPIST-1e,57.0,False,433.0,0.0,0.0,371.0,0.0,False,1584,01,F,P
+9060_01,Earth,False,TRAPPIST-1e,28.0,False,0.0,8.0,338.0,135.0,390.0,False,9060,01,F,P
+7338_01,Mars,False,TRAPPIST-1e,42.0,False,1318.0,0.0,1386.0,0.0,0.0,False,7338,01,D,P
+4324_01,Mars,False,55 Cancri e,3.0,False,0.0,0.0,0.0,0.0,0.0,True,4324,01,F,S
+7916_01,Earth,True,TRAPPIST-1e,37.0,False,0.0,0.0,0.0,0.0,0.0,False,7916,01,G,P
+0539_02,Europa,True,55 Cancri e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,0539,02,C,P
+2748_01,Earth,False,55 Cancri e,29.0,False,143.0,548.0,0.0,0.0,0.0,True,2748,01,F,S
+3027_01,Earth,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,False,3027,01,G,P
+2992_01,Earth,False,PSO J318.5-22,49.0,False,0.0,0.0,0.0,160.0,528.0,False,2992,01,F,S
+3999_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,1017.0,0.0,0.0,0.0,False,3999,01,G,P
+4690_01,Europa,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,4690,01,B,P
+3747_03,Europa,False,TRAPPIST-1e,53.0,False,0.0,3377.0,0.0,193.0,5563.0,False,3747,03,B,P
+7904_01,Earth,True,TRAPPIST-1e,53.0,False,0.0,0.0,0.0,0.0,0.0,True,7904,01,F,S
+6139_03,Europa,False,TRAPPIST-1e,58.0,False,0.0,1073.0,0.0,803.0,988.0,True,6139,03,C,S
+7162_01,Earth,False,TRAPPIST-1e,65.0,False,43.0,21.0,22.0,50.0,731.0,False,7162,01,F,P
+6085_01,Earth,False,TRAPPIST-1e,46.0,False,0.0,0.0,868.0,0.0,3.0,True,6085,01,F,P
+7780_01,Earth,False,55 Cancri e,33.0,False,0.0,53.0,615.0,9.0,0.0,True,7780,01,F,P
+0518_01,Earth,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,0518,01,F,S
+6976_01,Earth,False,TRAPPIST-1e,21.0,False,27.0,0.0,782.0,0.0,0.0,True,6976,01,G,P
+8610_01,Earth,True,PSO J318.5-22,15.0,False,0.0,0.0,0.0,0.0,0.0,True,8610,01,G,P
+4006_05,Earth,False,55 Cancri e,52.0,False,0.0,704.0,0.0,0.0,0.0,True,4006,05,F,S
+5821_01,Europa,False,55 Cancri e,44.0,False,0.0,496.0,99.0,317.0,5615.0,False,5821,01,C,P
+3883_02,Europa,False,TRAPPIST-1e,38.0,False,0.0,3060.0,0.0,4.0,2325.0,False,3883,02,B,S
+3012_01,Earth,False,TRAPPIST-1e,66.0,False,1187.0,1.0,0.0,6.0,0.0,False,3012,01,G,S
+1026_01,Earth,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,False,1026,01,G,S
+7273_01,Earth,False,55 Cancri e,36.0,False,207.0,0.0,450.0,94.0,0.0,True,7273,01,G,S
+3756_01,Mars,True,TRAPPIST-1e,18.0,False,0.0,0.0,0.0,0.0,0.0,True,3756,01,F,S
+2927_01,Mars,True,55 Cancri e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,2927,01,F,P
+2390_01,Earth,False,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,59.0,4120.0,False,2390,01,G,P
+4565_01,Earth,False,TRAPPIST-1e,24.0,False,191.0,497.0,0.0,0.0,16.0,False,4565,01,G,P
+5501_01,Earth,False,TRAPPIST-1e,35.0,False,702.0,104.0,5.0,76.0,0.0,True,5501,01,G,S
+7994_01,Earth,False,PSO J318.5-22,25.0,False,153.0,0.0,0.0,388.0,0.0,False,7994,01,G,P
+6672_04,Mars,True,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,True,6672,04,F,P
+7128_03,Europa,False,55 Cancri e,34.0,False,0.0,2612.0,1.0,131.0,2714.0,False,7128,03,B,P
+8959_01,Europa,True,TRAPPIST-1e,32.0,False,0.0,0.0,0.0,0.0,0.0,True,8959,01,C,P
+6152_02,Europa,False,TRAPPIST-1e,31.0,False,0.0,53.0,0.0,2963.0,1017.0,False,6152,02,B,S
+2237_01,Europa,False,55 Cancri e,28.0,False,0.0,162.0,741.0,3733.0,99.0,True,2237,01,C,S
+7277_01,Earth,True,TRAPPIST-1e,36.0,False,0.0,0.0,0.0,0.0,0.0,True,7277,01,G,S
+4352_02,Europa,False,TRAPPIST-1e,31.0,False,22.0,10025.0,2.0,124.0,1.0,True,4352,02,C,S
+1306_01,Europa,False,TRAPPIST-1e,44.0,False,0.0,3863.0,1.0,1010.0,514.0,True,1306,01,B,S
+6432_01,Europa,False,55 Cancri e,55.0,False,114.0,222.0,0.0,2575.0,2919.0,False,6432,01,D,P
+8257_01,Mars,False,TRAPPIST-1e,41.0,False,396.0,0.0,653.0,0.0,0.0,False,8257,01,E,P
+6490_01,Europa,True,55 Cancri e,57.0,False,0.0,0.0,0.0,0.0,0.0,True,6490,01,C,P
+4453_01,Europa,False,TRAPPIST-1e,28.0,False,0.0,2560.0,0.0,134.0,307.0,False,4453,01,D,P
+6139_02,Europa,True,TRAPPIST-1e,4.0,False,0.0,0.0,0.0,0.0,0.0,True,6139,02,C,S
+2712_01,Europa,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,True,2712,01,B,S
+2398_01,Earth,False,TRAPPIST-1e,21.0,False,0.0,780.0,44.0,0.0,5.0,False,2398,01,F,P
+2572_01,Europa,True,55 Cancri e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,2572,01,C,S
+6094_01,Europa,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,6094,01,C,S
+0012_01,Earth,False,TRAPPIST-1e,31.0,False,32.0,0.0,876.0,0.0,0.0,False,0012,01,F,S
+3422_02,Europa,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,3422,02,E,P
+6562_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,23.0,30.0,815.0,False,6562,01,F,P
+4883_01,Earth,True,TRAPPIST-1e,38.0,False,0.0,0.0,0.0,0.0,0.0,True,4883,01,G,P
+7068_01,Earth,False,PSO J318.5-22,45.0,False,0.0,0.0,0.0,0.0,595.0,False,7068,01,F,S
+6979_01,Earth,False,TRAPPIST-1e,22.0,False,712.0,6.0,70.0,0.0,0.0,False,6979,01,E,P
+2441_01,Earth,False,55 Cancri e,17.0,False,0.0,11.0,493.0,0.0,372.0,False,2441,01,F,S
+6073_01,Mars,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,6073,01,F,S
+8825_01,Earth,True,55 Cancri e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,8825,01,G,S
+5601_04,Earth,False,TRAPPIST-1e,21.0,False,958.0,1668.0,82.0,0.0,78.0,True,5601,04,F,S
+8885_01,Mars,False,TRAPPIST-1e,29.0,False,876.0,1.0,54.0,125.0,0.0,False,8885,01,D,S
+2540_01,Mars,False,TRAPPIST-1e,24.0,False,345.0,0.0,451.0,0.0,582.0,False,2540,01,E,S
+6315_01,Europa,False,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,6.0,9837.0,False,6315,01,C,S
+5412_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,806.0,0.0,2.0,0.0,True,5412,01,G,P
+7691_01,Mars,True,TRAPPIST-1e,42.0,False,0.0,0.0,0.0,0.0,0.0,True,7691,01,F,P
+3612_01,Earth,False,TRAPPIST-1e,24.0,False,1.0,790.0,0.0,0.0,0.0,True,3612,01,E,S
+3653_01,Earth,False,TRAPPIST-1e,29.0,False,97.0,0.0,444.0,366.0,0.0,False,3653,01,G,S
+0397_01,Mars,True,TRAPPIST-1e,45.0,False,0.0,0.0,0.0,0.0,0.0,True,0397,01,F,S
+5236_01,Earth,False,TRAPPIST-1e,46.0,False,1.0,0.0,898.0,0.0,96.0,True,5236,01,E,P
+3382_01,Earth,False,PSO J318.5-22,53.0,False,2.0,18.0,705.0,0.0,1.0,False,3382,01,F,P
+5878_01,Europa,True,55 Cancri e,47.0,False,0.0,0.0,0.0,0.0,0.0,True,5878,01,B,S
+8107_01,Earth,False,PSO J318.5-22,71.0,False,48.0,43.0,0.0,78.0,534.0,False,8107,01,F,P
+4426_01,Mars,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,4426,01,F,S
+6313_01,Europa,False,TRAPPIST-1e,60.0,False,0.0,190.0,3.0,1964.0,30.0,False,6313,01,D,S
+0614_01,Earth,False,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,0614,01,G,S
+5840_01,Earth,True,TRAPPIST-1e,23.0,False,0.0,0.0,0.0,0.0,0.0,False,5840,01,G,P
+1523_02,Europa,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,1523,02,B,S
+3209_01,Mars,True,TRAPPIST-1e,10.0,False,0.0,0.0,0.0,0.0,0.0,True,3209,01,F,P
+8295_01,Mars,False,TRAPPIST-1e,40.0,False,1309.0,0.0,0.0,0.0,0.0,False,8295,01,F,S
+0129_01,Earth,True,PSO J318.5-22,22.0,False,0.0,0.0,0.0,0.0,0.0,True,0129,01,G,S
+7247_01,Earth,False,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,1150.0,False,7247,01,F,S
+1463_01,Earth,False,PSO J318.5-22,23.0,False,200.0,414.0,73.0,1.0,1.0,False,1463,01,F,S
+3769_01,Mars,False,TRAPPIST-1e,47.0,False,1037.0,0.0,258.0,4.0,0.0,False,3769,01,E,S
+6665_04,Europa,False,55 Cancri e,35.0,False,0.0,2504.0,0.0,0.0,5496.0,False,6665,04,B,P
+8292_01,Europa,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,8292,01,C,S
+1049_02,Mars,True,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,1049,02,F,P
+8460_01,Earth,False,TRAPPIST-1e,39.0,False,0.0,21.0,63.0,677.0,0.0,False,8460,01,F,S
+1086_02,Earth,False,TRAPPIST-1e,11.0,False,0.0,0.0,0.0,0.0,0.0,False,1086,02,G,P
+4996_01,Mars,True,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,4996,01,F,S
+3755_01,Earth,True,TRAPPIST-1e,24.0,False,0.0,0.0,0.0,0.0,0.0,False,3755,01,F,S
+3279_04,Europa,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,3279,04,C,S
+7249_02,Mars,False,TRAPPIST-1e,0.0,False,0.0,0.0,0.0,0.0,0.0,True,7249,02,F,S
+4005_05,Earth,True,PSO J318.5-22,40.0,False,0.0,0.0,0.0,0.0,0.0,True,4005,05,G,P
+3745_01,Earth,False,TRAPPIST-1e,19.0,False,0.0,2.0,14.0,755.0,0.0,False,3745,01,G,P
+1256_01,Mars,False,TRAPPIST-1e,27.0,False,1277.0,0.0,1.0,10.0,9.0,False,1256,01,E,S
+5871_01,Earth,False,55 Cancri e,24.0,False,0.0,1369.0,848.0,0.0,0.0,True,5871,01,F,S
+0430_01,Earth,False,TRAPPIST-1e,29.0,False,0.0,1026.0,0.0,16.0,0.0,True,0430,01,F,S
+1941_01,Earth,False,TRAPPIST-1e,20.0,False,717.0,0.0,0.0,0.0,0.0,False,1941,01,F,S
+4113_01,Europa,True,55 Cancri e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,4113,01,B,P
+7022_02,Europa,False,TRAPPIST-1e,46.0,False,0.0,664.0,0.0,2.0,2177.0,False,7022,02,D,S
+7328_01,Earth,False,TRAPPIST-1e,14.0,False,399.0,22.0,458.0,506.0,187.0,False,7328,01,F,S
+1651_01,Earth,True,PSO J318.5-22,43.0,False,0.0,0.0,0.0,0.0,0.0,False,1651,01,G,P
+3176_01,Europa,False,TRAPPIST-1e,77.0,False,0.0,9032.0,0.0,128.0,1464.0,True,3176,01,E,P
+4176_03,Mars,False,TRAPPIST-1e,20.0,False,760.0,0.0,742.0,352.0,0.0,True,4176,03,F,P
+6455_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,3818.0,0.0,1877.0,136.0,False,6455,01,D,P
+9049_01,Europa,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,True,9049,01,C,S
+4438_01,Mars,False,TRAPPIST-1e,36.0,False,721.0,0.0,471.0,0.0,0.0,False,4438,01,F,P
+4173_01,Earth,False,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,658.0,133.0,False,4173,01,E,P
+0789_02,Europa,False,TRAPPIST-1e,30.0,False,0.0,142.0,870.0,89.0,3497.0,False,0789,02,A,S
+5927_05,Europa,True,TRAPPIST-1e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,5927,05,B,P
+8168_02,Earth,False,TRAPPIST-1e,32.0,False,293.0,889.0,1.0,1.0,200.0,False,8168,02,F,S
+2486_02,Earth,False,TRAPPIST-1e,17.0,False,584.0,738.0,54.0,0.0,621.0,False,2486,02,F,P
+3609_01,Europa,False,55 Cancri e,28.0,False,5.0,2052.0,0.0,3340.0,0.0,False,3609,01,C,P
+8539_01,Earth,False,TRAPPIST-1e,20.0,False,59.0,29.0,27.0,0.0,0.0,False,8539,01,G,S
+6624_01,Earth,False,TRAPPIST-1e,44.0,False,1175.0,0.0,13.0,642.0,498.0,False,6624,01,G,P
+2658_01,Earth,False,TRAPPIST-1e,21.0,False,366.0,1136.0,795.0,132.0,0.0,False,2658,01,F,P
+8938_02,Mars,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,8938,02,F,S
+2203_01,Mars,False,TRAPPIST-1e,43.0,False,2019.0,0.0,560.0,0.0,0.0,False,2203,01,D,S
+8845_02,Earth,False,TRAPPIST-1e,23.0,False,0.0,1204.0,40.0,0.0,375.0,False,8845,02,E,P
+3543_03,Europa,True,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,True,3543,03,C,P
+7280_01,Mars,False,TRAPPIST-1e,34.0,False,5959.0,0.0,3.0,0.0,0.0,False,7280,01,F,P
+0714_03,Earth,False,TRAPPIST-1e,12.0,False,0.0,0.0,0.0,0.0,0.0,True,0714,03,G,P
+0813_01,Mars,True,TRAPPIST-1e,59.0,False,0.0,0.0,0.0,0.0,0.0,True,0813,01,F,P
+4726_01,Europa,False,TRAPPIST-1e,26.0,False,0.0,1910.0,0.0,1777.0,0.0,True,4726,01,C,S
+6663_01,Earth,False,TRAPPIST-1e,20.0,False,402.0,25.0,9.0,373.0,0.0,False,6663,01,G,P
+1435_01,Earth,False,TRAPPIST-1e,23.0,False,0.0,20.0,26.0,0.0,659.0,False,1435,01,G,P
+1376_01,Earth,True,TRAPPIST-1e,41.0,False,0.0,0.0,0.0,0.0,0.0,False,1376,01,G,P
+7890_03,Earth,True,TRAPPIST-1e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,7890,03,G,S
+4172_06,Mars,True,TRAPPIST-1e,15.0,False,0.0,0.0,0.0,0.0,0.0,True,4172,06,F,P
+5885_08,Earth,False,TRAPPIST-1e,25.0,False,0.0,0.0,892.0,0.0,0.0,True,5885,08,G,S
+3063_03,Earth,False,TRAPPIST-1e,19.0,False,1.0,0.0,0.0,450.0,254.0,False,3063,03,E,P
+7749_02,Mars,False,TRAPPIST-1e,37.0,False,416.0,56.0,1912.0,0.0,0.0,False,7749,02,D,P
+1994_01,Earth,False,TRAPPIST-1e,17.0,False,0.0,0.0,249.0,537.0,5.0,True,1994,01,E,P
+5142_02,Mars,False,TRAPPIST-1e,20.0,False,859.0,3.0,0.0,939.0,0.0,False,5142,02,F,P
+6796_01,Earth,False,TRAPPIST-1e,31.0,False,470.0,0.0,0.0,182.0,52.0,False,6796,01,G,P
+8374_01,Europa,True,55 Cancri e,37.0,False,0.0,0.0,0.0,0.0,0.0,True,8374,01,F,S
+0964_02,Europa,True,TRAPPIST-1e,48.0,False,0.0,0.0,0.0,0.0,0.0,True,0964,02,B,P
+2453_01,Mars,True,TRAPPIST-1e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,2453,01,E,P
+7205_01,Mars,False,TRAPPIST-1e,27.0,False,1030.0,0.0,158.0,0.0,28.0,False,7205,01,F,S
+2224_01,Earth,False,TRAPPIST-1e,14.0,False,0.0,600.0,0.0,204.0,0.0,True,2224,01,F,S
+0433_01,Europa,False,55 Cancri e,27.0,False,0.0,0.0,0.0,0.0,0.0,True,0433,01,B,P
+9201_01,Earth,False,PSO J318.5-22,30.0,False,0.0,816.0,0.0,0.0,0.0,True,9201,01,G,S
+7224_01,Earth,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,7224,01,G,S
+7029_02,Earth,True,PSO J318.5-22,49.0,False,0.0,0.0,0.0,0.0,0.0,False,7029,02,F,P
+0522_01,Earth,False,TRAPPIST-1e,42.0,False,0.0,0.0,750.0,0.0,156.0,False,0522,01,E,P
+5647_01,Europa,True,TRAPPIST-1e,35.0,False,0.0,0.0,0.0,0.0,0.0,True,5647,01,C,P
+2884_01,Mars,False,TRAPPIST-1e,37.0,False,912.0,0.0,0.0,0.0,0.0,False,2884,01,D,P
+4359_02,Europa,False,55 Cancri e,40.0,False,0.0,17687.0,0.0,425.0,155.0,True,4359,02,C,P
+8992_01,Mars,False,TRAPPIST-1e,46.0,False,479.0,4.0,699.0,0.0,0.0,False,8992,01,D,P
+0767_01,Earth,False,TRAPPIST-1e,49.0,False,0.0,6.0,679.0,15.0,187.0,False,0767,01,G,S
+4210_01,Europa,True,55 Cancri e,50.0,False,0.0,0.0,0.0,0.0,0.0,True,4210,01,C,S
+3729_01,Earth,True,PSO J318.5-22,40.0,False,0.0,0.0,0.0,0.0,0.0,True,3729,01,G,P
+7816_01,Earth,False,PSO J318.5-22,37.0,False,0.0,925.0,0.0,0.0,0.0,True,7816,01,F,S
+1134_01,Europa,True,55 Cancri e,13.0,False,0.0,0.0,0.0,0.0,0.0,True,1134,01,F,S
+4485_01,Mars,True,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,4485,01,F,P
+6148_01,Mars,True,TRAPPIST-1e,43.0,False,0.0,0.0,0.0,0.0,0.0,True,6148,01,F,S
+7395_01,Europa,True,55 Cancri e,17.0,False,0.0,0.0,0.0,0.0,0.0,True,7395,01,B,S
+5814_07,Mars,True,TRAPPIST-1e,39.0,False,0.0,0.0,0.0,0.0,0.0,True,5814,07,D,S
+1161_02,Europa,False,55 Cancri e,19.0,False,0.0,1291.0,0.0,16139.0,687.0,False,1161,02,B,S
+3597_01,Earth,False,TRAPPIST-1e,25.0,False,0.0,813.0,89.0,12.0,0.0,False,3597,01,G,P
+0258_01,Earth,False,TRAPPIST-1e,22.0,False,0.0,0.0,313.0,299.0,92.0,False,0258,01,F,S
+2314_01,Earth,True,TRAPPIST-1e,13.0,False,0.0,0.0,0.0,0.0,0.0,False,2314,01,G,S
+7856_01,Earth,False,TRAPPIST-1e,34.0,False,0.0,0.0,0.0,156.0,620.0,False,7856,01,F,S
+6413_01,Europa,False,TRAPPIST-1e,65.0,False,0.0,1420.0,0.0,85.0,827.0,False,6413,01,A,S
+9251_01,Mars,True,TRAPPIST-1e,25.0,False,0.0,0.0,0.0,0.0,0.0,True,9251,01,F,S
+7359_01,Earth,False,PSO J318.5-22,21.0,False,0.0,434.0,0.0,75.0,135.0,True,7359,01,E,S
+2139_01,Mars,True,TRAPPIST-1e,19.0,False,0.0,0.0,0.0,0.0,0.0,True,2139,01,F,S
+8129_04,Earth,False,55 Cancri e,27.0,False,3.0,13.0,0.0,0.0,788.0,False,8129,04,F,P
+2518_02,Europa,True,55 Cancri e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,2518,02,C,P
+1588_02,Europa,False,55 Cancri e,35.0,False,0.0,17394.0,0.0,724.0,0.0,True,1588,02,E,P
+5441_01,Europa,True,55 Cancri e,24.0,False,0.0,0.0,0.0,0.0,0.0,True,5441,01,B,S
+9144_01,Earth,False,TRAPPIST-1e,22.0,False,1.0,702.0,0.0,0.0,0.0,False,9144,01,F,S
+1730_01,Earth,False,55 Cancri e,17.0,False,68.0,0.0,0.0,0.0,795.0,True,1730,01,E,P
+5968_01,Earth,False,TRAPPIST-1e,27.0,False,17.0,0.0,0.0,49.0,867.0,False,5968,01,F,P
+5303_02,Earth,False,TRAPPIST-1e,7.0,False,0.0,0.0,0.0,0.0,0.0,True,5303,02,G,P
+5474_01,Earth,True,TRAPPIST-1e,21.0,False,0.0,0.0,0.0,0.0,0.0,True,5474,01,F,S
+2596_01,Mars,False,TRAPPIST-1e,20.0,False,59.0,0.0,1646.0,1657.0,0.0,False,2596,01,D,P
+4706_01,Earth,True,TRAPPIST-1e,30.0,False,0.0,0.0,0.0,0.0,0.0,False,4706,01,G,P
+4223_02,Mars,False,55 Cancri e,24.0,False,469.0,0.0,0.0,196.0,0.0,True,4223,02,E,S
+6146_01,Europa,False,TRAPPIST-1e,31.0,False,0.0,0.0,0.0,0.0,0.0,False,6146,01,B,P
+3995_03,Earth,False,55 Cancri e,27.0,False,0.0,0.0,2.0,0.0,808.0,False,3995,03,G,P
+4352_01,Europa,False,TRAPPIST-1e,37.0,False,33.0,3484.0,17.0,4.0,1384.0,True,4352,01,C,S
+1540_02,Europa,False,TRAPPIST-1e,33.0,True,0.0,7139.0,22.0,0.0,553.0,True,1540,02,C,P
+0571_05,Europa,True,55 Cancri e,16.0,False,0.0,0.0,0.0,0.0,0.0,True,0571,05,C,P
+7499_01,Earth,False,55 Cancri e,20.0,False,30.0,132.0,1121.0,0.0,0.0,True,7499,01,F,P
+4569_02,Europa,False,55 Cancri e,37.0,False,0.0,2235.0,7.0,4098.0,89.0,False,4569,02,B,P
+1452_03,Europa,False,55 Cancri e,34.0,False,0.0,1646.0,0.0,51.0,1462.0,False,1452,03,C,P
+1568_01,Earth,False,TRAPPIST-1e,22.0,False,1018.0,100.0,0.0,9.0,0.0,False,1568,01,F,S
+6540_01,Earth,False,TRAPPIST-1e,13.0,False,0.0,671.0,0.0,8.0,0.0,True,6540,01,G,P
+5772_01,Mars,False,55 Cancri e,23.0,False,610.0,858.0,75.0,1358.0,0.0,False,5772,01,F,P
+4893_01,Earth,True,55 Cancri e,31.0,False,0.0,0.0,0.0,0.0,0.0,True,4893,01,G,S
+8344_01,Mars,True,TRAPPIST-1e,29.0,False,0.0,0.0,0.0,0.0,0.0,True,8344,01,D,S
+5330_01,Earth,False,TRAPPIST-1e,20.0,False,0.0,0.0,708.0,101.0,0.0,True,5330,01,F,P
+5868_01,Earth,False,TRAPPIST-1e,62.0,False,104.0,53.0,194.0,436.0,0.0,False,5868,01,E,S
+4390_02,Mars,True,TRAPPIST-1e,44.0,False,0.0,0.0,0.0,0.0,0.0,True,4390,02,F,P
+7242_01,Europa,True,55 Cancri e,30.0,False,0.0,0.0,0.0,0.0,0.0,True,7242,01,B,S
+7214_01,Earth,False,55 Cancri e,22.0,False,30.0,0.0,690.0,41.0,0.0,True,7214,01,F,S
+4999_01,Earth,False,TRAPPIST-1e,30.0,False,1120.0,0.0,0.0,0.0,794.0,False,4999,01,F,S
+6692_01,Europa,True,55 Cancri e,26.0,False,0.0,0.0,0.0,0.0,0.0,True,6692,01,B,S
+8841_01,Mars,True,TRAPPIST-1e,28.0,False,0.0,0.0,0.0,0.0,0.0,True,8841,01,F,P
+3613_01,Earth,False,TRAPPIST-1e,18.0,False,0.0,733.0,0.0,0.0,0.0,True,3613,01,F,P
+5945_02,Earth,True,55 Cancri e,34.0,False,0.0,0.0,0.0,0.0,0.0,True,5945,02,G,S
+0769_01,Europa,True,55 Cancri e,54.0,False,0.0,0.0,0.0,0.0,0.0,True,0769,01,B,S
+7038_01,Earth,True,TRAPPIST-1e,51.0,False,0.0,0.0,0.0,0.0,0.0,False,7038,01,G,P
+1661_01,Europa,False,TRAPPIST-1e,56.0,False,0.0,0.0,0.0,0.0,0.0,False,1661,01,A,S
+6788_01,Earth,False,TRAPPIST-1e,56.0,False,2.0,736.0,0.0,71.0,0.0,False,6788,01,G,P
+6574_01,Europa,False,TRAPPIST-1e,22.0,False,0.0,335.0,0.0,818.0,3014.0,False,6574,01,A,P
+3704_01,Earth,False,TRAPPIST-1e,21.0,False,120.0,235.0,0.0,0.0,0.0,False,3704,01,F,S
+5459_01,Europa,False,TRAPPIST-1e,38.0,False,0.0,347.0,0.0,1545.0,2187.0,False,5459,01,C,S
+2345_01,Earth,True,PSO J318.5-22,53.0,False,0.0,0.0,0.0,0.0,0.0,False,2345,01,G,S
+1452_04,Europa,False,TRAPPIST-1e,33.0,False,0.0,774.0,0.0,6255.0,6.0,False,1452,04,C,P
+4008_01,Mars,True,TRAPPIST-1e,33.0,False,0.0,0.0,0.0,0.0,0.0,True,4008,01,F,S
+1733_01,Earth,False,TRAPPIST-1e,15.0,False,1336.0,108.0,0.0,0.0,0.0,False,1733,01,F,P
+6158_01,Earth,True,PSO J318.5-22,14.0,False,0.0,0.0,0.0,0.0,0.0,True,6158,01,G,S
+6102_01,Earth,False,PSO J318.5-22,26.0,False,104.0,0.0,0.0,280.0,216.0,False,6102,01,F,S
+4411_01,Earth,False,PSO J318.5-22,37.0,False,715.0,0.0,54.0,0.0,0.0,True,4411,01,G,S
