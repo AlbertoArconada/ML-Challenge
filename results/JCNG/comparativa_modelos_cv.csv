@@ -1,0 +1,6 @@
+modelo,accuracy_train,accuracy_cv,std_cv
+Dummy (clase mayoritaria),0.5036,0.5036,0.0003
+Regresión logística,0.7747,0.7718,0.0062
+Árbol de decisión,0.9997,0.7433,0.0118
+Random Forest,0.9997,0.7972,0.0074
+Gradient Boosting,0.9003,0.8103,0.0021

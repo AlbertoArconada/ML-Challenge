@@ -1,0 +1,4 @@
+modelo,accuracy,precision,recall,f1,roc_auc
+Regresión logística,0.778,0.774,0.79,0.7819,0.8599
+Random Forest,0.8033,0.8119,0.7934,0.8025,0.9012
+Gradient Boosting,0.8108,0.8083,0.8185,0.8134,0.9092
