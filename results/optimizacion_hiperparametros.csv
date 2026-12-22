@@ -1,0 +1,4 @@
+modelo,mejores_parametros,accuracy_train,accuracy_cv,std_cv
+Regresión logística,{'C': 0.1},0.7748,0.7724,0.0064
+Random Forest,"{'max_depth': 12, 'min_samples_leaf': 3}",0.8849,0.806,0.0062
+Gradient Boosting,"{'learning_rate': 0.03, 'max_depth': None, 'max_iter': 200}",0.8709,0.8112,0.0019
