@@ -1,7 +1,7 @@
-matplotlib
-tensorflow
-tensorflow-decision-forests
-pandas
-numpy
-seaborn
-matplotlib
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.6
+joblib>=1.4
+jupyter
